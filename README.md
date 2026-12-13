@@ -2,7 +2,7 @@
 
 Web estática con los resultados de los 61 concellos y una calculadora de lo que hace falta para obtener concejales.
 
-- **Mapa** de la retención necesaria para sacar el primer concejal.
+- **Mapa** con dos vistas: concejales que saldrían con la retención elegida (rotulados en cada concello) y retención necesaria para el primer concejal.
 - **Ficha por concello**: votos y % para el 1.º, 2.º y 3.º concejal, escenario con la retención elegida, reparto simulado y resultados de cada elección.
 - **Tabla** ordenable de todos los concellos.
 

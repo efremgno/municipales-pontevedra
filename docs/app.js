@@ -4,7 +4,7 @@
 const S = {
   datos: null, mapa: null,
   base: null, ref: null, ret: 1, ajuste: false, partic: true,
-  sel: null, verElec: null,
+  sel: null, verElec: null, modoMapa: "escenario",
   orden: { clave: "retNec", asc: true }, filtro: "",
   calc: {},   // resultados del escenario por concello
 };
@@ -107,17 +107,33 @@ function recalcular() {
   for (const ine in S.datos.concellos) S.calc[ine] = calcular(ine);
 }
 
-// ---------- Clases de retención para el mapa ----------
-const CLASES = [
-  { max: 0.5, var: "--r1", txt: "Hasta 50 %" },
-  { max: 0.75, var: "--r2", txt: "50–75 %" },
-  { max: 1.0, var: "--r3", txt: "75–100 %" },
-  { max: 1.5, var: "--r4", txt: "100–150 % (hay que crecer)" },
-  { max: Infinity, var: "--r5", txt: "Más del 150 %" },
+// ---------- Clases del mapa ----------
+// Modo «escenario»: concejales que saldrían con la retención elegida.
+const CLASES_ESC = [
+  { cls: "e3", txt: "3 o más concejales" },
+  { cls: "e2", txt: "2 concejales" },
+  { cls: "e1", txt: "1 concejal" },
+  { cls: "ec", txt: "No entra, pero cerca (≥ 80 % de lo necesario)" },
+  { cls: "e0", txt: "No entra" },
 ];
-function clase(r) {
-  if (r == null) return { var: "--r0", txt: "Sin voto de referencia" };
-  return CLASES.find(c => r <= c.max);
+function claseEsc(k) {
+  if (!k || k.retNec == null) return "sd";
+  if (k.escVox >= 3) return "e3";
+  if (k.escVox === 2) return "e2";
+  if (k.escVox === 1) return "e1";
+  return estado(k).cls === "cerca" ? "ec" : "e0";
+}
+// Modo «retención»: verde = alcanzable sin crecer, naranja = hace falta crecer.
+const CLASES_RET = [
+  { max: 0.6, cls: "g3", txt: "Menos del 60 % · muy asequible" },
+  { max: 0.8, cls: "g2", txt: "60–80 %" },
+  { max: 1.0, cls: "g1", txt: "80–100 % · justo" },
+  { max: 1.3, cls: "o1", txt: "100–130 % · hay que crecer" },
+  { max: Infinity, cls: "o2", txt: "Más del 130 % · difícil" },
+];
+function claseRet(k) {
+  if (!k || k.retNec == null) return "sd";
+  return CLASES_RET.find(c => k.retNec <= c.max).cls;
 }
 function estado(k) {
   if (!k || k.retNec == null) return { cls: "no", txt: "Sin datos" };
@@ -166,6 +182,17 @@ function pintarResumen() {
 }
 
 // ---------- Mapa ----------
+function centroide(anillo) {
+  // Centroide de un polígono (fórmula del área con signo)
+  let A = 0, cx = 0, cy = 0;
+  for (let i = 0, j = anillo.length - 1; i < anillo.length; j = i++) {
+    const [x0, y0] = anillo[j], [x1, y1] = anillo[i];
+    const f = x0 * y1 - x1 * y0;
+    A += f; cx += (x0 + x1) * f; cy += (y0 + y1) * f;
+  }
+  return Math.abs(A) < 1e-9 ? [anillo[0][0], anillo[0][1], 0] : [cx / (3 * A), cy / (3 * A), Math.abs(A / 2)];
+}
+
 function montarMapa() {
   const svg = $("#mapa");
   const k = Math.cos(42.4 * Math.PI / 180);
@@ -177,11 +204,17 @@ function montarMapa() {
   }
   const W = 600, esc_ = W / (maxX - minX), H = (maxY - minY) * esc_;
   svg.setAttribute("viewBox", `0 0 ${W} ${H.toFixed(0)}`);
-  const xy = p => { const [x, y] = proj(p); return ((x - minX) * esc_).toFixed(1) + "," + ((y - minY) * esc_).toFixed(1); };
-  svg.innerHTML = S.mapa.features.map(f => {
-    const d = f.geometry.coordinates.map(pol => pol.map(r => "M" + r.map(xy).join("L") + "Z").join("")).join("");
-    return `<path data-ine="${f.id}" d="${d}"></path>`;
-  }).join("");
+  const pxy = p => { const [x, y] = proj(p); return [(x - minX) * esc_, (y - minY) * esc_]; };
+  let paths = "", etiquetas = "";
+  for (const f of S.mapa.features) {
+    const anillos = f.geometry.coordinates.map(pol => pol.map(r => r.map(pxy)));
+    const d = anillos.map(pol => pol.map(r => "M" + r.map(([x, y]) => x.toFixed(1) + "," + y.toFixed(1)).join("L") + "Z").join("")).join("");
+    paths += `<path data-ine="${f.id}" d="${d}"></path>`;
+    // La etiqueta va en el centro del trozo más grande (las islas no cuentan)
+    const [cx, cy] = anillos.map(pol => centroide(pol[0])).sort((a, b) => b[2] - a[2])[0];
+    etiquetas += `<text class="lbl" data-ine="${f.id}" x="${cx.toFixed(1)}" y="${cy.toFixed(1)}"></text>`;
+  }
+  svg.innerHTML = `<g class="capas">${paths}</g><g class="etiquetas">${etiquetas}</g>`;
 
   const tip = $("#tip"), wrap = $(".mapa-wrap");
   svg.addEventListener("mousemove", e => {
@@ -189,28 +222,56 @@ function montarMapa() {
     if (!ine) { tip.hidden = true; return; }
     const c = S.datos.concellos[ine], k2 = S.calc[ine], st = estado(k2);
     tip.innerHTML = `<b>${esc(c ? c.nombre : ine)}</b>` + (k2 ?
-      `Retención necesaria: <strong>${pct(k2.retNec, 0)}</strong><br>
-       Votos para el 1.er concejal: ${fmt(k2.necesarios[0])}<br>
-       Escenario: ${fmt(k2.proy)} votos · ${st.txt}` : "Sin datos");
+      `${st.txt} con un ${Math.round(S.ret * 100)} % de retención<br>
+       Votos para el 1.er concejal: <strong>${fmt(k2.necesarios[0])}</strong> (${pct(k2.necPct[0])})<br>
+       Retención necesaria: <strong>${pct(k2.retNec, 0)}</strong><br>
+       Vox en el escenario: ${fmt(k2.proy)} votos` : "Sin datos");
     tip.hidden = false;
     const b = wrap.getBoundingClientRect();
     let x = e.clientX - b.left + 14, y = e.clientY - b.top + 14;
-    if (x + 240 > b.width) x = e.clientX - b.left - 250;
+    if (x + 250 > b.width) x = e.clientX - b.left - 260;
     tip.style.left = x + "px"; tip.style.top = y + "px";
   });
   svg.addEventListener("mouseleave", () => { tip.hidden = true; });
   svg.addEventListener("click", e => { const ine = e.target.dataset && e.target.dataset.ine; if (ine) seleccionar(ine); });
 
-  $("#leyenda").innerHTML = [...CLASES, { var: "--r0", txt: "Sin voto de referencia" }]
-    .map(c => `<span><i style="background:var(${c.var})"></i>${c.txt}</span>`).join("");
+  document.querySelectorAll(".modo-mapa button").forEach(bt => bt.onclick = () => {
+    S.modoMapa = bt.dataset.modo; pintarMapa();
+  });
 }
 
 function pintarMapa() {
-  document.querySelectorAll("#mapa path").forEach(p => {
+  const esc_ = S.modoMapa !== "retencion";
+  document.querySelectorAll(".modo-mapa button").forEach(bt => bt.classList.toggle("on", bt.dataset.modo === (esc_ ? "escenario" : "retencion")));
+  const svg = $("#mapa");
+  svg.querySelectorAll("path").forEach(p => {
     const k = S.calc[p.dataset.ine];
-    p.style.fill = `var(${clase(k ? k.retNec : null).var})`;
-    p.classList.toggle("sel", p.dataset.ine === S.sel);
+    p.setAttribute("class", (esc_ ? claseEsc(k) : claseRet(k)) + (p.dataset.ine === S.sel ? " sel" : ""));
   });
+  svg.querySelectorAll("text.lbl").forEach(t => {
+    const k = S.calc[t.dataset.ine];
+    const cls = esc_ ? claseEsc(k) : claseRet(k);
+    t.setAttribute("class", "lbl t-" + cls);
+    t.textContent = esc_ ? (k && k.escVox ? k.escVox : "") : (k && k.retNec != null ? Math.round(k.retNec * 100) : "");
+  });
+  // Lo seleccionado, encima del resto para que se vea el borde
+  const sel = svg.querySelector(`path[data-ine="${S.sel}"]`);
+  if (sel) sel.parentNode.appendChild(sel);
+
+  const ks = Object.values(S.calc).filter(Boolean);
+  const cuenta = c => ks.filter(k => (esc_ ? claseEsc(k) : claseRet(k)) === c).length;
+  const ret = Math.round(S.ret * 100);
+  if (esc_) {
+    const entra = ks.filter(k => k.escVox > 0), conc = entra.reduce((a, k) => a + k.escVox, 0);
+    $("#mapaTitulo").textContent = `Con un ${ret} % de retención, Vox entraría en ${entra.length} concellos y sacaría ${conc} concejales`;
+    $("#mapaNota").textContent = "El número de cada concello son los concejales que saldrían. Mueve la retención arriba para ver cómo cambia.";
+  } else {
+    $("#mapaTitulo").textContent = "Qué parte del voto de referencia hay que conservar para sacar el primer concejal";
+    $("#mapaNota").textContent = "El número es esa retención en %. Cuanto más bajo, más fácil. No depende de la retención elegida.";
+  }
+  const clases = esc_ ? CLASES_ESC : CLASES_RET;
+  $("#leyenda").innerHTML = clases.map(c => `<span><i class="${c.cls}"></i>${c.txt} <b>${cuenta(c.cls)}</b></span>`).join("") +
+    (cuenta("sd") ? `<span><i class="sd"></i>Sin datos <b>${cuenta("sd")}</b></span>` : "");
 }
 
 // ---------- Tabla ----------
@@ -337,12 +398,17 @@ function todo() {
 }
 
 // ---------- Inicio ----------
-Promise.all([fetch("data/datos.json?v=4").then(r => r.json()), fetch("data/mapa.json?v=4").then(r => r.json())])
+Promise.all([fetch("data/datos.json?v=7").then(r => r.json()), fetch("data/mapa.json?v=7").then(r => r.json())])
   .then(([datos, mapa]) => {
     S.datos = datos; S.mapa = mapa;
     montarControles(); montarMapa();
     const h = location.hash.slice(1);
     if (datos.concellos[h]) S.sel = h;
     todo();
+    if (!S.sel) {
+      // Sin concello en la dirección: se abre el que menos retención necesita
+      const mejor = Object.values(S.calc).filter(k => k && k.retNec != null).sort((a, b) => a.retNec - b.retNec)[0];
+      if (mejor) { S.sel = mejor.ine; pintarMapa(); pintarFicha(); pintarTabla(); }
+    }
   })
   .catch(e => { document.body.insertAdjacentHTML("afterbegin", `<p style="padding:1rem;color:#b3261e">No se pudieron cargar los datos: ${esc(e.message)}</p>`); });

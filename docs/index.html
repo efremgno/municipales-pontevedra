@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Municipales 2027 · Provincia de Pontevedra</title>
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
 <header class="cabecera">
@@ -37,8 +37,12 @@
 
 <main class="principal">
   <section class="mapa-caja">
-    <h2>¿Qué retención hace falta para entrar?</h2>
-    <p class="nota">Porcentaje del voto de referencia que habría que mantener para sacar el primer concejal. Cuanto más bajo, más fácil.</p>
+    <div class="modo-mapa" role="group" aria-label="Qué muestra el mapa">
+      <button type="button" data-modo="escenario" class="on">Concejales en el escenario</button>
+      <button type="button" data-modo="retencion">Retención necesaria</button>
+    </div>
+    <h2 id="mapaTitulo"></h2>
+    <p class="nota" id="mapaNota"></p>
     <div class="mapa-wrap">
       <svg id="mapa" role="img" aria-label="Mapa de los concellos de Pontevedra"></svg>
       <div id="tip" class="tip" hidden></div>
@@ -72,6 +76,6 @@
   mapa, límites municipales del IGN.</p>
 </footer>
 
-<script src="app.js?v=4"></script>
+<script src="app.js?v=7"></script>
 </body>
 </html>

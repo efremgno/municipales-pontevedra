@@ -9,9 +9,12 @@
   --acento-suave: #eaf5e2;
   --malo: #b3261e;
   --sombra: 0 1px 2px rgba(0,0,0,.06);
-  /* Rampa ordinal del mapa: más oscuro = menos retención necesaria */
-  --r1: #2a7514; --r2: #4ea62d; --r3: #7cc95a; --r4: #b5e39b; --r5: #e4f4d8;
-  --r0: #d4d4d0;
+  /* Mapa, modo escenario: más intenso = más concejales */
+  --e3: #1f6b12; --e2: #4fa82e; --e1: #a9dc8a; --ec: #f2c66d; --e0: #e4e4e0; --sd: #f4f4f2;
+  --t-e3: #fff; --t-e2: #fff; --t-e1: #14380a; --t-ec: #4a3505;
+  /* Mapa, modo retención: verde alcanzable, naranja hay que crecer; más intenso = más extremo */
+  --g3: #1f6b12; --g2: #5bb236; --g1: #c3e6a9; --o1: #f7c48f; --o2: #d9622b;
+  --t-g3: #fff; --t-g2: #102b08; --t-g1: #14380a; --t-o1: #4a2a0c; --t-o2: #fff;
   --mapa-trazo: #ffffff;
 }
 @media (prefers-color-scheme: dark) {
@@ -25,8 +28,10 @@
     --acento: #7ccf55;
     --acento-suave: #1f2c19;
     --malo: #f07167;
-    --r1: #9be07a; --r2: #6cc244; --r3: #4a9a2b; --r4: #33711e; --r5: #244a17;
-    --r0: #3a3a3a;
+    --e3: #a6e57f; --e2: #5fae38; --e1: #2f6a1d; --ec: #8a6a1f; --e0: #333333; --sd: #262626;
+    --t-e3: #10260a; --t-e2: #0c1f06; --t-e1: #fff; --t-ec: #fff;
+    --g3: #a6e57f; --g2: #5fae38; --g1: #2c5320; --o1: #6b4022; --o2: #f08a4b;
+    --t-g3: #10260a; --t-g2: #0c1f06; --t-g1: #fff; --t-o1: #fff; --t-o2: #2a1203;
     --mapa-trazo: #1c1c1c;
   }
 }
@@ -68,7 +73,8 @@ h3 { font-size: .92rem; margin: 1.1rem 0 .4rem; color: var(--texto-2); text-tran
 }
 .mapa-wrap { position: relative; }
 #mapa { width: 100%; height: auto; display: block; margin-top: .5rem; }
-#mapa path { stroke: var(--mapa-trazo); stroke-width: .8; cursor: pointer; vector-effect: non-scaling-stroke; }
+#mapa path { stroke: var(--mapa-trazo); stroke-width: .8; cursor: pointer; vector-effect: non-scaling-stroke; fill: var(--sd); }
+#mapa .lbl { font: 700 13px system-ui, sans-serif; text-anchor: middle; dominant-baseline: central; pointer-events: none; }
 #mapa path:hover { stroke: var(--texto); stroke-width: 1.5; }
 #mapa path.sel { stroke: var(--texto); stroke-width: 2.5; }
 .tip {
@@ -77,6 +83,31 @@ h3 { font-size: .92rem; margin: 1.1rem 0 .4rem; color: var(--texto-2); text-tran
   box-shadow: 0 4px 14px rgba(0,0,0,.15); max-width: 240px; z-index: 5;
 }
 .tip b { display: block; margin-bottom: .15rem; }
+#mapa path.e3, .leyenda i.e3 { fill: var(--e3); background: var(--e3); }
+#mapa path.e2, .leyenda i.e2 { fill: var(--e2); background: var(--e2); }
+#mapa path.e1, .leyenda i.e1 { fill: var(--e1); background: var(--e1); }
+#mapa path.ec, .leyenda i.ec { fill: var(--ec); background: var(--ec); }
+#mapa path.e0, .leyenda i.e0 { fill: var(--e0); background: var(--e0); }
+#mapa path.sd, .leyenda i.sd { fill: var(--sd); background: var(--sd); }
+#mapa path.g3, .leyenda i.g3 { fill: var(--g3); background: var(--g3); }
+#mapa path.g2, .leyenda i.g2 { fill: var(--g2); background: var(--g2); }
+#mapa path.g1, .leyenda i.g1 { fill: var(--g1); background: var(--g1); }
+#mapa path.o1, .leyenda i.o1 { fill: var(--o1); background: var(--o1); }
+#mapa path.o2, .leyenda i.o2 { fill: var(--o2); background: var(--o2); }
+#mapa .t-e3 { fill: var(--t-e3); }
+#mapa .t-e2 { fill: var(--t-e2); }
+#mapa .t-e1 { fill: var(--t-e1); }
+#mapa .t-ec { fill: var(--t-ec); }
+#mapa .t-g3 { fill: var(--t-g3); }
+#mapa .t-g2 { fill: var(--t-g2); }
+#mapa .t-g1 { fill: var(--t-g1); }
+#mapa .t-o1 { fill: var(--t-o1); }
+#mapa .t-o2 { fill: var(--t-o2); }
+.modo-mapa { display: inline-flex; border: 1px solid var(--borde); border-radius: 8px; overflow: hidden; margin-bottom: .7rem; }
+.modo-mapa button { font: inherit; font-size: .82rem; padding: .35rem .75rem; border: 0; background: var(--superficie); color: var(--texto-2); cursor: pointer; }
+.modo-mapa button + button { border-left: 1px solid var(--borde); }
+.modo-mapa button.on { background: var(--texto); color: var(--superficie); font-weight: 600; }
+.leyenda b { color: var(--texto); font-weight: 600; }
 .leyenda { display: flex; flex-wrap: wrap; gap: .4rem .9rem; font-size: .8rem; color: var(--texto-2); margin-top: .6rem; }
 .leyenda span { display: inline-flex; align-items: center; gap: .35rem; }
 .leyenda i { width: 14px; height: 14px; border-radius: 3px; display: inline-block; border: 1px solid var(--borde); }
@@ -129,4 +160,5 @@ th.num { text-align: right; }
   .controles, .resumen, .principal, .tabla-caja, .pie { margin-left: .8rem; margin-right: .8rem; }
   .tile { flex: 1 1 140px; min-width: 0; }
   .tile .v { font-size: 1.3rem; }
+  #mapa .lbl { font-size: 19px; }
 }
