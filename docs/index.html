@@ -9,7 +9,7 @@
   // Antes de pintar nada, para que no parpadee: el tema elegido la última vez
   try { const t = localStorage.getItem("tema"); if (t === "claro" || t === "oscuro") document.documentElement.dataset.tema = t; } catch (e) {}
 </script>
-<link rel="stylesheet" href="style.css?v=9">
+<link rel="stylesheet" href="style.css?v=12">
 </head>
 <body>
 <header class="cabecera">
@@ -66,6 +66,7 @@
       <div id="tip" class="tip" hidden></div>
     </div>
     <div id="leyenda" class="leyenda"></div>
+    <div id="mapaSel" class="mapa-sel" hidden></div>
   </section>
   <section class="ficha" id="ficha">
     <p class="vacio">Elige un concello en el mapa o en la tabla.</p>
@@ -75,7 +76,10 @@
 <section class="tabla-caja">
   <div class="tabla-cab">
     <h2>Todos los concellos</h2>
-    <input type="search" id="buscar" placeholder="Buscar concello…" aria-label="Buscar concello">
+    <div class="tabla-herr">
+      <input type="search" id="buscar" placeholder="Buscar concello…" aria-label="Buscar concello">
+      <label class="orden-movil">Ordenar por <select id="ordenMovil"></select></label>
+    </div>
   </div>
   <div class="tabla-scroll">
     <table id="tabla"></table>
@@ -94,6 +98,6 @@
   mapa, límites municipales del IGN.</p>
 </footer>
 
-<script src="app.js?v=9"></script>
+<script src="app.js?v=12"></script>
 </body>
 </html>

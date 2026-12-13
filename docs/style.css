@@ -204,3 +204,69 @@ th.num { text-align: right; }
   .tile .v { font-size: 1.3rem; }
   #mapa .lbl { font-size: 19px; }
 }
+
+/* ---------- Responsive ---------- */
+.corto, .orden-movil { display: none; }
+.mapa-sel { display: none; }
+.ficha .probar label { white-space: nowrap; }
+.ficha .probar #probarRes { margin-left: .4rem; }
+.tabla-herr { display: flex; gap: .6rem; align-items: center; flex-wrap: wrap; }
+.orden-movil { font-size: .8rem; color: var(--texto-2); gap: .35rem; align-items: center; }
+.orden-movil select { font: inherit; font-size: .85rem; padding: .3rem .4rem; border: 1px solid var(--borde); border-radius: 6px; background: var(--superficie); color: var(--texto); }
+
+@media (max-width: 900px) {
+  /* El mapa y la ficha van uno debajo del otro: bajo el mapa, un resumen del concello tocado */
+  .mapa-sel:not([hidden]) {
+    display: flex; justify-content: space-between; align-items: center; gap: .6rem;
+    margin-top: .7rem; padding: .55rem .7rem; border: 1px solid var(--borde); border-radius: 8px;
+    background: var(--fondo); font-size: .85rem;
+  }
+  .mapa-sel button { flex: none; font: inherit; font-size: .82rem; font-weight: 600; padding: .4rem .7rem; border: 0; border-radius: 6px; background: var(--texto); color: var(--superficie); cursor: pointer; }
+}
+
+@media (max-width: 640px) {
+  body { font-size: 14px; }
+  h1 { font-size: 1.12rem; }
+  .sub { font-size: .8rem; }
+  .controles { padding: .7rem .8rem; gap: .7rem; }
+  .controles label:not(.chk) { flex: 1 1 100%; }
+  .controles select { width: 100%; }
+  .mapa-caja, .ficha, .tabla-caja { padding: .8rem; }
+  .modo-mapa { display: grid; grid-template-columns: 1fr 1fr; width: 100%; }
+  .modo-mapa button { padding: .45rem .3rem; }
+  .leyenda { gap: .3rem .7rem; font-size: .76rem; }
+
+  /* Ficha: las tablas caben en el ancho */
+  .ficha table { font-size: .8rem; }
+  .ficha th, .ficha td { white-space: normal; padding: .3rem .25rem; }
+  .ficha-cab h2 { font-size: 1.15rem; }
+  .largo { display: none; }
+  .corto { display: inline; }
+  .calc input { width: 86px; }
+  .barras { grid-template-columns: 74px 1fr; font-size: .78rem; gap: 2px 6px; }
+  .barras .val { grid-column: 2; margin-bottom: 4px; }
+  .elec-sel button { font-size: .74rem; }
+}
+
+@media (max-width: 900px) {
+  /* Tabla de concellos: una tarjeta por concello */
+  .tabla-herr { width: 100%; }
+  .tabla-herr input { flex: 1 1 100%; }
+  .orden-movil { display: flex; flex: 1 1 100%; }
+  .orden-movil select { flex: 1; }
+  #tabla thead { display: none; }
+  #tabla, #tabla tbody { display: block; }
+  #tabla tr { display: grid; grid-template-columns: 1fr 1fr; gap: .35rem .8rem; padding: .7rem .2rem; border-bottom: 1px solid var(--borde); }
+  #tabla td { border: 0; padding: 0; white-space: normal; text-align: left; font-size: .82rem; }
+  #tabla td::before { content: attr(data-l); display: block; font-size: .68rem; color: var(--texto-2); text-transform: uppercase; letter-spacing: .02em; }
+  #tabla td.c-nombre { grid-column: 1; grid-row: 1; font-size: .98rem; font-weight: 650; }
+  #tabla td.c-escenario { grid-column: 2; grid-row: 1; text-align: right; align-self: center; }
+  #tabla td.c-nombre::before, #tabla td.c-escenario::before { display: none; }
+  #tabla tbody tr.sel { outline-offset: 0; border-radius: 6px; }
+}
+@media (min-width: 641px) and (max-width: 900px) {
+  #tabla tr { grid-template-columns: repeat(3, 1fr); }
+  #tabla td.c-escenario { grid-column: 2 / 4; }
+  .tabla-herr input { flex: 1 1 auto; }
+  .orden-movil { flex: 0 1 auto; }
+}

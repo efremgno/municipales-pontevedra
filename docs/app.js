@@ -217,7 +217,8 @@ function montarMapa() {
   svg.innerHTML = `<g class="capas">${paths}</g><g class="etiquetas">${etiquetas}</g>`;
 
   const tip = $("#tip"), wrap = $(".mapa-wrap");
-  svg.addEventListener("mousemove", e => {
+  svg.addEventListener("pointermove", e => {
+    if (e.pointerType !== "mouse") return;   // en pantallas táctiles no hay «pasar por encima»
     const ine = e.target.dataset && e.target.dataset.ine;
     if (!ine) { tip.hidden = true; return; }
     const c = S.datos.concellos[ine], k2 = S.calc[ine], st = estado(k2);
@@ -232,12 +233,24 @@ function montarMapa() {
     if (x + 250 > b.width) x = e.clientX - b.left - 260;
     tip.style.left = x + "px"; tip.style.top = y + "px";
   });
-  svg.addEventListener("mouseleave", () => { tip.hidden = true; });
+  svg.addEventListener("pointerleave", () => { tip.hidden = true; });
   svg.addEventListener("click", e => { const ine = e.target.dataset && e.target.dataset.ine; if (ine) seleccionar(ine); });
 
   document.querySelectorAll(".modo-mapa button").forEach(bt => bt.onclick = () => {
     S.modoMapa = bt.dataset.modo; pintarMapa();
   });
+}
+
+function pintarMapaSel() {
+  const caja = $("#mapaSel");
+  const c = S.sel && S.datos.concellos[S.sel], k = S.sel && S.calc[S.sel];
+  if (!c) { caja.hidden = true; return; }
+  const st = estado(k);
+  caja.hidden = false;
+  caja.innerHTML = `<div><b>${esc(c.nombre)}</b> <span class="estado ${st.cls}">${st.txt}</span><br>
+    <span class="dim">${k ? `1.er concejal: ${fmt(k.necesarios[0])} votos · retención ${pct(k.retNec, 0)}` : "Sin datos"}</span></div>
+    <button type="button" id="irFicha">Ver ficha ↓</button>`;
+  $("#irFicha").onclick = () => $("#ficha").scrollIntoView({ behavior: "smooth", block: "start" });
 }
 
 function pintarMapa() {
@@ -254,6 +267,7 @@ function pintarMapa() {
     t.setAttribute("class", "lbl t-" + cls);
     t.textContent = esc_ ? (k && k.escVox ? k.escVox : "") : (k && k.retNec != null ? Math.round(k.retNec * 100) : "");
   });
+  pintarMapaSel();
   // Lo seleccionado, encima del resto para que se vea el borde
   const sel = svg.querySelector(`path[data-ine="${S.sel}"]`);
   if (sel) sel.parentNode.appendChild(sel);
@@ -301,7 +315,11 @@ function pintarTabla() {
   const baseE = S.datos.elecciones.find(e => e.id === S.base), refE = S.datos.elecciones.find(e => e.id === S.ref);
   const titulo = c => c.clave === "voxBase" && baseE ? `Vox ${baseE.corto}` : c.clave === "voxRef" && refE ? `Vox ${refE.corto}` : c.txt;
   t.innerHTML = `<thead><tr>${COLS.map(c => `<th data-c="${c.clave}" class="${c.num ? "num" : ""} ${c.clave === S.orden.clave ? "orden" + (S.orden.asc ? " asc" : "") : ""}">${esc(titulo(c))}</th>`).join("")}</tr></thead>
-  <tbody>${filas.map(([ine, c]) => `<tr data-ine="${ine}" class="${ine === S.sel ? "sel" : ""}">${COLS.map(col => `<td class="${col.num ? "num" : ""}">${col.html(c, S.calc[ine])}</td>`).join("")}</tr>`).join("")}</tbody>`;
+  <tbody>${filas.map(([ine, c]) => `<tr data-ine="${ine}" class="${ine === S.sel ? "sel" : ""}">${COLS.map(col => `<td class="${col.num ? "num" : ""} c-${col.clave}" data-l="${esc(titulo(col))}">${col.html(c, S.calc[ine])}</td>`).join("")}</tr>`).join("")}</tbody>`;
+  const om = $("#ordenMovil");
+  om.innerHTML = COLS.map(c => `<option value="${c.clave}">${esc(titulo(c))}</option>`).join("");
+  om.value = S.orden.clave;
+  om.onchange = () => { const c = om.value; S.orden = { clave: c, asc: c === "nombre" || c === "retNec" || c === "nec" }; pintarTabla(); };
   t.querySelectorAll("th").forEach(th => th.onclick = () => {
     const c = th.dataset.c;
     S.orden = S.orden.clave === c ? { clave: c, asc: !S.orden.asc } : { clave: c, asc: c === "nombre" || c === "retNec" || c === "nec" };
@@ -343,9 +361,9 @@ function pintarFicha() {
       <b>${k.escVox ? `${k.escVox} concejal${k.escVox > 1 ? "es" : ""}` : "no entraría"}</b>${!k.escVox && falta > 0 ? `; faltarían ${fmt(falta)} votos` : ""}.
     </div>
     <h3>Lo que hace falta</h3>
-    <table class="calc"><thead><tr><th></th><th class="num">Votos</th><th class="num">% válidos</th><th class="num">Retención necesaria</th></tr></thead><tbody>
+    <table class="calc"><thead><tr><th></th><th class="num">Votos</th><th class="num">% válidos</th><th class="num">Retención<span class="largo"> necesaria</span></th></tr></thead><tbody>
     ${k.necesarios.map((v, i) => v == null ? "" : `<tr><td>${i + 1}.º concejal</td><td class="num">${fmt(v)}</td><td class="num">${pct(k.necPct[i])}</td><td class="num">${k.voxRefAj ? pct(v / k.voxRefAj, 0) : "—"}</td></tr>`).join("")}
-    <tr><td>Prueba con</td><td class="num"><input type="number" id="probar" min="0" step="10" value="${k.proy}"> votos</td><td colspan="2" id="probarRes" class="num"></td></tr>
+    <tr class="probar"><td>Prueba con</td><td colspan="3"><label><input type="number" id="probar" min="0" step="10" value="${k.proy}" inputmode="numeric"> votos</label> <span id="probarRes"></span></td></tr>
     </tbody></table>
     <p class="nota">Con los demás partidos como en ${esc(S.datos.elecciones.find(e => e.id === S.base).corto)}${S.ajuste ? ", movidos según el cambio entre generales" : ""}. La barrera es el 5 % de los votos válidos.</p>
     <h3>Reparto en el escenario</h3>
@@ -361,7 +379,7 @@ function pintarFicha() {
   const filas = S.datos.elecciones.filter(e => c.res[e.id]).map(e => {
     const r = c.res[e.id], v = votosFam(r, "VOX");
     const conc = r.partidos.filter(p => p.f === "VOX").reduce((a, p) => a + (p.e || 0), 0);
-    return `<tr><td>${esc(e.largo)}</td><td class="num">${v ? fmt(v) : "—"}</td><td class="num">${v ? pct(v / validos(r)) : "—"}</td><td class="num">${e.tipo === "municipales" ? (v ? conc : "no se presentó") : ""}</td></tr>`;
+    return `<tr><td><span class="largo">${esc(e.largo)}</span><span class="corto">${esc(e.corto)}</span></td><td class="num">${v ? fmt(v) : "—"}</td><td class="num">${v ? pct(v / validos(r)) : "—"}</td><td class="num">${e.tipo === "municipales" ? (v ? conc : "no se presentó") : ""}</td></tr>`;
   }).join("");
   h += `<h3>Vox en cada elección</h3><table><thead><tr><th>Elección</th><th class="num">Votos</th><th class="num">% válidos</th><th class="num">Concejales</th></tr></thead><tbody>${filas}</tbody></table>`;
 
@@ -427,7 +445,7 @@ function montarTema() {
 montarTema();
 
 // ---------- Inicio ----------
-Promise.all([fetch("data/datos.json?v=9").then(r => r.json()), fetch("data/mapa.json?v=9").then(r => r.json())])
+Promise.all([fetch("data/datos.json?v=12").then(r => r.json()), fetch("data/mapa.json?v=12").then(r => r.json())])
   .then(([datos, mapa]) => {
     S.datos = datos; S.mapa = mapa;
     montarControles(); montarMapa();
