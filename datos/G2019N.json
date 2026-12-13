@@ -1,0 +1,4079 @@
+{
+ "fuente": "Ministerio del Interior, vía resultados por municipio de Grupo Serra (ultimahora.es)",
+ "concellos": {
+  "36020": {
+   "nombre_fuente": "Agolada",
+   "censo": 2172,
+   "votantes": 1435,
+   "blancos": 19,
+   "nulos": 17,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 666
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 360
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 121
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 99
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 72
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 60
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 10
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 9
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 2
+    }
+   ]
+  },
+  "36001": {
+   "nombre_fuente": "Arbo",
+   "censo": 2397,
+   "votantes": 1674,
+   "blancos": 6,
+   "nulos": 23,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 722
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 456
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 172
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 117
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 83
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 62
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 14
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 12
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 3
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 2
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 1
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 1
+    }
+   ]
+  },
+  "36003": {
+   "nombre_fuente": "Baiona",
+   "censo": 10023,
+   "votantes": 6877,
+   "blancos": 66,
+   "nulos": 88,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 2275
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1951
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 1004
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 519
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 407
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 372
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 126
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 45
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 8
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 6
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 6
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 4
+    }
+   ]
+  },
+  "36002": {
+   "nombre_fuente": "Barro",
+   "censo": 3049,
+   "votantes": 1994,
+   "blancos": 22,
+   "nulos": 26,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 771
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 490
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 245
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 213
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 134
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 59
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 17
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 11
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 3
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 2
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 1
+    }
+   ]
+  },
+  "36004": {
+   "nombre_fuente": "Bueu",
+   "censo": 10109,
+   "votantes": 6611,
+   "blancos": 79,
+   "nulos": 109,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 2102
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1696
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 1115
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 597
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 387
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 278
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 145
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 70
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 11
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 9
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 7
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 6
+    }
+   ]
+  },
+  "36005": {
+   "nombre_fuente": "Caldas de Reis",
+   "censo": 8105,
+   "votantes": 5258,
+   "blancos": 54,
+   "nulos": 106,
+   "partidos": [
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1745
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1725
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 531
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 388
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 365
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 218
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 77
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 28
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 9
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 6
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 5
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 1
+    }
+   ]
+  },
+  "36006": {
+   "nombre_fuente": "Cambados",
+   "censo": 11502,
+   "votantes": 8057,
+   "blancos": 53,
+   "nulos": 130,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 2961
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 2034
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 918
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 773
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 622
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 353
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 116
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 69
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 9
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 8
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 6
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 5
+    }
+   ]
+  },
+  "36007": {
+   "nombre_fuente": "Campo Lameiro",
+   "censo": 1610,
+   "votantes": 1047,
+   "blancos": 5,
+   "nulos": 31,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 442
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 326
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 78
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 67
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 52
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 33
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 8
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 3
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 1
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 1
+    }
+   ]
+  },
+  "36008": {
+   "nombre_fuente": "Cangas",
+   "censo": 21845,
+   "votantes": 14553,
+   "blancos": 138,
+   "nulos": 180,
+   "partidos": [
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 3808
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 3469
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 3433
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 1476
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 764
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 655
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 413
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 133
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 26
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 26
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 19
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 13
+    }
+   ]
+  },
+  "36009": {
+   "nombre_fuente": "Cañiza (A)",
+   "censo": 4401,
+   "votantes": 2712,
+   "blancos": 33,
+   "nulos": 63,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1042
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 806
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 301
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 209
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 116
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 83
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 31
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 17
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 5
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 2
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 2
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 2
+    }
+   ]
+  },
+  "36010": {
+   "nombre_fuente": "Catoira",
+   "censo": 2825,
+   "votantes": 1983,
+   "blancos": 19,
+   "nulos": 36,
+   "partidos": [
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 678
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 487
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 262
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 247
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 111
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 77
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 43
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 14
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 5
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 2
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 2
+    }
+   ]
+  },
+  "36902": {
+   "nombre_fuente": "Cerdedo-Cotobade",
+   "censo": 5028,
+   "votantes": 3453,
+   "blancos": 19,
+   "nulos": 57,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1368
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1105
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 303
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 231
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 196
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 100
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 36
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 29
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 4
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 2
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 2
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 1
+    }
+   ]
+  },
+  "36013": {
+   "nombre_fuente": "Covelo",
+   "censo": 2216,
+   "votantes": 1298,
+   "blancos": 18,
+   "nulos": 8,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 549
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 331
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 141
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 97
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 75
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 49
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 12
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 11
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 3
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 3
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 1
+    }
+   ]
+  },
+  "36014": {
+   "nombre_fuente": "Crecente",
+   "censo": 1867,
+   "votantes": 1265,
+   "blancos": 16,
+   "nulos": 22,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 615
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 321
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 95
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 73
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 49
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 36
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 16
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 11
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 5
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 2
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 2
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 2
+    }
+   ]
+  },
+  "36015": {
+   "nombre_fuente": "Cuntis",
+   "censo": 4079,
+   "votantes": 2653,
+   "blancos": 29,
+   "nulos": 47,
+   "partidos": [
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 956
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 823
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 262
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 193
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 175
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 110
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 34
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 19
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 3
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 1
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 1
+    }
+   ]
+  },
+  "36016": {
+   "nombre_fuente": "Dozón",
+   "censo": 1069,
+   "votantes": 639,
+   "blancos": 5,
+   "nulos": 6,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 400
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 109
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 48
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 39
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 17
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 11
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 2
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 1
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 1
+    }
+   ]
+  },
+  "36017": {
+   "nombre_fuente": "Estrada (A)",
+   "censo": 17363,
+   "votantes": 11771,
+   "blancos": 123,
+   "nulos": 173,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 4481
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 3287
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 1177
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 1111
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 799
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 369
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 134
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 65
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 17
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 14
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 11
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 10
+    }
+   ]
+  },
+  "36018": {
+   "nombre_fuente": "Forcarei",
+   "censo": 3033,
+   "votantes": 1951,
+   "blancos": 9,
+   "nulos": 25,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 814
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 636
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 130
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 118
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 114
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 80
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 11
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 5
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 3
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 2
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 2
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 2
+    }
+   ]
+  },
+  "36019": {
+   "nombre_fuente": "Fornelos de Montes",
+   "censo": 1462,
+   "votantes": 916,
+   "blancos": 8,
+   "nulos": 8,
+   "partidos": [
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 442
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 225
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 81
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 62
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 51
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 25
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 7
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 5
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 1
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 1
+    }
+   ]
+  },
+  "36021": {
+   "nombre_fuente": "Gondomar",
+   "censo": 12180,
+   "votantes": 8188,
+   "blancos": 115,
+   "nulos": 130,
+   "partidos": [
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 2521
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 2263
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 1371
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 698
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 463
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 367
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 156
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 66
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 15
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 9
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 7
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 7
+    }
+   ]
+  },
+  "36022": {
+   "nombre_fuente": "Grove (O)",
+   "censo": 9046,
+   "votantes": 5834,
+   "blancos": 37,
+   "nulos": 114,
+   "partidos": [
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1937
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1286
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 1224
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 509
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 337
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 213
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 111
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 35
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 10
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 9
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 7
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 5
+    }
+   ]
+  },
+  "36023": {
+   "nombre_fuente": "Guarda (A)",
+   "censo": 8258,
+   "votantes": 5504,
+   "blancos": 44,
+   "nulos": 120,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1717
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1347
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 876
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 562
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 385
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 275
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 101
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 55
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 7
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 6
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 5
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 4
+    }
+   ]
+  },
+  "36901": {
+   "nombre_fuente": "Illa de Arousa (A)",
+   "censo": 4154,
+   "votantes": 3094,
+   "blancos": 21,
+   "nulos": 65,
+   "partidos": [
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1236
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 658
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 407
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 313
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 193
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 114
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 57
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 16
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 6
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 5
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 2
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 1
+    }
+   ]
+  },
+  "36024": {
+   "nombre_fuente": "Lalín",
+   "censo": 16335,
+   "votantes": 11431,
+   "blancos": 99,
+   "nulos": 175,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 5223
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 2551
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 1036
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 939
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 732
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 511
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 99
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 39
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 9
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 7
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 6
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 5
+    }
+   ]
+  },
+  "36025": {
+   "nombre_fuente": "Lama (A)",
+   "censo": 2127,
+   "votantes": 1235,
+   "blancos": 5,
+   "nulos": 14,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 584
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 242
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 126
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 99
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 78
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 62
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 12
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 7
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 2
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 2
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 1
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 1
+    }
+   ]
+  },
+  "36026": {
+   "nombre_fuente": "Marín",
+   "censo": 19890,
+   "votantes": 13041,
+   "blancos": 169,
+   "nulos": 150,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 4659
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 3453
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 1715
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 1178
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 723
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 570
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 237
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 134
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 19
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 19
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 9
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 6
+    }
+   ]
+  },
+  "36027": {
+   "nombre_fuente": "Meaño",
+   "censo": 4401,
+   "votantes": 2940,
+   "blancos": 20,
+   "nulos": 159,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1094
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 749
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 296
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 239
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 179
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 128
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 41
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 20
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 7
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 4
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 2
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 2
+    }
+   ]
+  },
+  "36028": {
+   "nombre_fuente": "Meis",
+   "censo": 4049,
+   "votantes": 2783,
+   "blancos": 22,
+   "nulos": 44,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1036
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 894
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 231
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 209
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 189
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 112
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 21
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 12
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 4
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 4
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 3
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 2
+    }
+   ]
+  },
+  "36029": {
+   "nombre_fuente": "Moaña",
+   "censo": 16126,
+   "votantes": 10936,
+   "blancos": 96,
+   "nulos": 165,
+   "partidos": [
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 3012
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 2727
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 2141
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 1297
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 562
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 534
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 247
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 106
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 15
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 14
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 11
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 9
+    }
+   ]
+  },
+  "36031": {
+   "nombre_fuente": "Mondariz-Balneario",
+   "censo": 563,
+   "votantes": 426,
+   "blancos": 7,
+   "nulos": 6,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 163
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 95
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 56
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 37
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 28
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 13
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 12
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 5
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 2
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 1
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 1
+    }
+   ]
+  },
+  "36030": {
+   "nombre_fuente": "Mondariz",
+   "censo": 3921,
+   "votantes": 2516,
+   "blancos": 31,
+   "nulos": 32,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 795
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 718
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 347
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 246
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 209
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 98
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 18
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 16
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 3
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 2
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 1
+    }
+   ]
+  },
+  "36032": {
+   "nombre_fuente": "Moraña",
+   "censo": 3527,
+   "votantes": 2407,
+   "blancos": 24,
+   "nulos": 38,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 985
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 675
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 210
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 189
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 163
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 82
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 22
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 12
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 7
+    }
+   ]
+  },
+  "36033": {
+   "nombre_fuente": "Mos",
+   "censo": 12305,
+   "votantes": 8759,
+   "blancos": 67,
+   "nulos": 162,
+   "partidos": [
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 2840
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 2487
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 1476
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 574
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 547
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 337
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 176
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 57
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 11
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 10
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 9
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 6
+    }
+   ]
+  },
+  "36034": {
+   "nombre_fuente": "Neves (As)",
+   "censo": 3299,
+   "votantes": 2155,
+   "blancos": 15,
+   "nulos": 23,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 753
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 619
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 268
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 178
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 159
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 93
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 17
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 16
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 5
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 4
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 4
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 1
+    }
+   ]
+  },
+  "36035": {
+   "nombre_fuente": "Nigrán",
+   "censo": 14615,
+   "votantes": 10011,
+   "blancos": 103,
+   "nulos": 131,
+   "partidos": [
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 3230
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 3003
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 1469
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 804
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 497
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 463
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 210
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 61
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 18
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 10
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 9
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 3
+    }
+   ]
+  },
+  "36036": {
+   "nombre_fuente": "Oia",
+   "censo": 2546,
+   "votantes": 1763,
+   "blancos": 14,
+   "nulos": 21,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 631
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 516
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 224
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 145
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 109
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 49
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 31
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 19
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 2
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 1
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 1
+    }
+   ]
+  },
+  "36037": {
+   "nombre_fuente": "Pazos de Borbén",
+   "censo": 2538,
+   "votantes": 1650,
+   "blancos": 12,
+   "nulos": 25,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 584
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 423
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 237
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 133
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 113
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 70
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 37
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 7
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 6
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 2
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 1
+    }
+   ]
+  },
+  "36041": {
+   "nombre_fuente": "Poio",
+   "censo": 13691,
+   "votantes": 9022,
+   "blancos": 85,
+   "nulos": 106,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 2996
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 2421
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 1097
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 920
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 579
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 508
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 176
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 87
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 16
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 15
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 12
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 4
+    }
+   ]
+  },
+  "36043": {
+   "nombre_fuente": "Ponte Caldelas",
+   "censo": 4696,
+   "votantes": 3038,
+   "blancos": 21,
+   "nulos": 35,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 959
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 855
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 359
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 323
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 306
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 108
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 38
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 26
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 3
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 3
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 1
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 1
+    }
+   ]
+  },
+  "36042": {
+   "nombre_fuente": "Ponteareas",
+   "censo": 18125,
+   "votantes": 11975,
+   "blancos": 126,
+   "nulos": 200,
+   "partidos": [
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 3515
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 3056
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 2252
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 987
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 849
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 615
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 204
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 96
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 25
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 23
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 15
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 12
+    }
+   ]
+  },
+  "36044": {
+   "nombre_fuente": "Pontecesures",
+   "censo": 2527,
+   "votantes": 1535,
+   "blancos": 12,
+   "nulos": 36,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 511
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 379
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 227
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 132
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 121
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 74
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 26
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 13
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 2
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 1
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 1
+    }
+   ]
+  },
+  "36038": {
+   "nombre_fuente": "Pontevedra",
+   "censo": 66807,
+   "votantes": 46235,
+   "blancos": 493,
+   "nulos": 454,
+   "partidos": [
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 14440
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 13097
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 6136
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 4065
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 3713
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 2322
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 993
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 338
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 68
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 60
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 34
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 22
+    }
+   ]
+  },
+  "36039": {
+   "nombre_fuente": "Porriño (O)",
+   "censo": 15609,
+   "votantes": 10562,
+   "blancos": 102,
+   "nulos": 221,
+   "partidos": [
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 3053
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 2943
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 1946
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 716
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 686
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 540
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 212
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 91
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 26
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 14
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 6
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 6
+    }
+   ]
+  },
+  "36040": {
+   "nombre_fuente": "Portas",
+   "censo": 2505,
+   "votantes": 1597,
+   "blancos": 15,
+   "nulos": 34,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 605
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 490
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 131
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 125
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 112
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 58
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 17
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 6
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 3
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 1
+    }
+   ]
+  },
+  "36045": {
+   "nombre_fuente": "Redondela",
+   "censo": 24459,
+   "votantes": 16966,
+   "blancos": 124,
+   "nulos": 231,
+   "partidos": [
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 5887
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 4181
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 3214
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 1220
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 990
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 517
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 331
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 178
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 31
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 23
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 21
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 18
+    }
+   ]
+  },
+  "36046": {
+   "nombre_fuente": "Ribadumia",
+   "censo": 4073,
+   "votantes": 2887,
+   "blancos": 31,
+   "nulos": 69,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 979
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 829
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 291
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 281
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 159
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 158
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 50
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 24
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 8
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 5
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 2
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 1
+    }
+   ]
+  },
+  "36047": {
+   "nombre_fuente": "Rodeiro",
+   "censo": 2248,
+   "votantes": 1379,
+   "blancos": 11,
+   "nulos": 16,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 622
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 436
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 103
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 100
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 54
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 26
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 4
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 3
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 2
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 1
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 1
+    }
+   ]
+  },
+  "36048": {
+   "nombre_fuente": "Rosal (O)",
+   "censo": 5248,
+   "votantes": 3429,
+   "blancos": 25,
+   "nulos": 51,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1028
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 957
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 507
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 426
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 177
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 166
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 54
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 23
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 5
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 5
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 4
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 1
+    }
+   ]
+  },
+  "36049": {
+   "nombre_fuente": "Salceda de Caselas",
+   "censo": 6990,
+   "votantes": 4877,
+   "blancos": 40,
+   "nulos": 90,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1643
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1190
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 744
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 399
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 372
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 227
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 106
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 43
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 9
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 6
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 6
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 2
+    }
+   ]
+  },
+  "36050": {
+   "nombre_fuente": "Salvaterra de Miño",
+   "censo": 7645,
+   "votantes": 5137,
+   "blancos": 48,
+   "nulos": 88,
+   "partidos": [
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1734
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1384
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 713
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 435
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 378
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 190
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 93
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 47
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 15
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 7
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 3
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 2
+    }
+   ]
+  },
+  "36051": {
+   "nombre_fuente": "Sanxenxo",
+   "censo": 14358,
+   "votantes": 9408,
+   "blancos": 86,
+   "nulos": 153,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 3404
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 2591
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 1046
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 820
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 588
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 463
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 144
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 82
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 11
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 8
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 7
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 5
+    }
+   ]
+  },
+  "36052": {
+   "nombre_fuente": "Silleda",
+   "censo": 7266,
+   "votantes": 4772,
+   "blancos": 43,
+   "nulos": 87,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1821
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1407
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 387
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 375
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 372
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 187
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 56
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 22
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 6
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 4
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 3
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 2
+    }
+   ]
+  },
+  "36053": {
+   "nombre_fuente": "Soutomaior",
+   "censo": 5783,
+   "votantes": 3955,
+   "blancos": 39,
+   "nulos": 56,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1140
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 923
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 669
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 547
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 352
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 134
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 57
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 26
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 6
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 5
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 1
+    }
+   ]
+  },
+  "36054": {
+   "nombre_fuente": "Tomiño",
+   "censo": 11107,
+   "votantes": 7027,
+   "blancos": 57,
+   "nulos": 133,
+   "partidos": [
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 2054
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 2038
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 929
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 732
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 565
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 327
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 110
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 52
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 12
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 10
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 5
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 3
+    }
+   ]
+  },
+  "36055": {
+   "nombre_fuente": "Tui",
+   "censo": 13585,
+   "votantes": 9177,
+   "blancos": 115,
+   "nulos": 191,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 2796
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 2662
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 1057
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 835
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 746
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 503
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 171
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 63
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 11
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 11
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 8
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 8
+    }
+   ]
+  },
+  "36056": {
+   "nombre_fuente": "Valga",
+   "censo": 4932,
+   "votantes": 3368,
+   "blancos": 24,
+   "nulos": 58,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1404
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 791
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 381
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 281
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 217
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 133
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 43
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 19
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 7
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 5
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 4
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 1
+    }
+   ]
+  },
+  "36057": {
+   "nombre_fuente": "Vigo",
+   "censo": 238417,
+   "votantes": 165843,
+   "blancos": 1641,
+   "nulos": 1579,
+   "partidos": [
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 60107
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 36865
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 30930
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 10686
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 9983
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 7772
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 3796
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 1701
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 256
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 231
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 171
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 125
+    }
+   ]
+  },
+  "36059": {
+   "nombre_fuente": "Vila de Cruces",
+   "censo": 4641,
+   "votantes": 2844,
+   "blancos": 29,
+   "nulos": 48,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1259
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 647
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 313
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 212
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 152
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 134
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 21
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 19
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 4
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 4
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 1
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 1
+    }
+   ]
+  },
+  "36058": {
+   "nombre_fuente": "Vilaboa",
+   "censo": 4957,
+   "votantes": 3043,
+   "blancos": 55,
+   "nulos": 49,
+   "partidos": [
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 985
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 885
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 358
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 290
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 219
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 123
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 49
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 23
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 4
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 2
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 1
+    }
+   ]
+  },
+  "36060": {
+   "nombre_fuente": "Vilagarcía de Arousa",
+   "censo": 30431,
+   "votantes": 19909,
+   "blancos": 206,
+   "nulos": 236,
+   "partidos": [
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 6600
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 5520
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 2919
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 1457
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 1386
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 899
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 408
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 190
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 36
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 26
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 20
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 6
+    }
+   ]
+  },
+  "36061": {
+   "nombre_fuente": "Vilanova de Arousa",
+   "censo": 8613,
+   "votantes": 5822,
+   "blancos": 56,
+   "nulos": 104,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 2610
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1362
+    },
+    {
+     "s": "PODEMOS-EU",
+     "n": "EN COMÚN-UNIDAS PODEMOS",
+     "v": 509
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 493
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 324
+    },
+    {
+     "s": "Cs",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANÍA",
+     "v": 232
+    },
+    {
+     "s": "MÁS PAÍS",
+     "n": "MÁS PAÍS-EQUO",
+     "v": 63
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CONTRA EL MALTRATO ANIMAL",
+     "v": 43
+    },
+    {
+     "s": "RECORTES CERO-GV",
+     "n": "RECORTES CERO-GRUPO VERDE",
+     "v": 11
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 5
+    },
+    {
+     "s": "EB",
+     "n": "ESCANOS EN BRANCO",
+     "v": 5
+    },
+    {
+     "s": "PUM+J",
+     "n": "POR UN MUNDO MÁIS XUSTO/POR UN MUNDO MÁS JUSTO",
+     "v": 5
+    }
+   ]
+  }
+ }
+}

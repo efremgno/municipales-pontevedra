@@ -1,0 +1,3499 @@
+{
+ "fuente": "Ministerio del Interior, vía resultados por municipio de Grupo Serra (ultimahora.es)",
+ "concellos": {
+  "36020": {
+   "nombre_fuente": "Agolada",
+   "censo": 1961,
+   "votantes": 1596,
+   "blancos": 9,
+   "nulos": 23,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 918
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 363
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 150
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 111
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 13
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 4
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 2
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 2
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 1
+    }
+   ]
+  },
+  "36001": {
+   "nombre_fuente": "Arbo",
+   "censo": 2341,
+   "votantes": 1915,
+   "blancos": 11,
+   "nulos": 20,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 920
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 570
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 232
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 117
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 27
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 8
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 7
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 2
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 1
+    }
+   ]
+  },
+  "36003": {
+   "nombre_fuente": "Baiona",
+   "censo": 10324,
+   "votantes": 8423,
+   "blancos": 74,
+   "nulos": 99,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 3536
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 2452
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 1268
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 651
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 213
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 73
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 20
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 20
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 15
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 2
+    }
+   ]
+  },
+  "36002": {
+   "nombre_fuente": "Barro",
+   "censo": 3032,
+   "votantes": 2441,
+   "blancos": 26,
+   "nulos": 28,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1147
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 609
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 329
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 238
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 29
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 27
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 5
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 2
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 1
+    }
+   ]
+  },
+  "36004": {
+   "nombre_fuente": "Bueu",
+   "censo": 10210,
+   "votantes": 8166,
+   "blancos": 83,
+   "nulos": 91,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 3293
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 2301
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 1583
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 520
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 165
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 62
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 35
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 22
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 10
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 1
+    }
+   ]
+  },
+  "36005": {
+   "nombre_fuente": "Caldas de Reis",
+   "censo": 8060,
+   "votantes": 6386,
+   "blancos": 52,
+   "nulos": 116,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 2766
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1997
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 852
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 432
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 82
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 55
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 11
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 10
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 7
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 6
+    }
+   ]
+  },
+  "36006": {
+   "nombre_fuente": "Cambados",
+   "censo": 11495,
+   "votantes": 9500,
+   "blancos": 72,
+   "nulos": 112,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 4526
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 2272
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 1549
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 664
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 142
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 107
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 20
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 16
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 12
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 8
+    }
+   ]
+  },
+  "36007": {
+   "nombre_fuente": "Campo Lameiro",
+   "censo": 1490,
+   "votantes": 1155,
+   "blancos": 11,
+   "nulos": 15,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 584
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 317
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 96
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 95
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 15
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 9
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 5
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 4
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 2
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 2
+    }
+   ]
+  },
+  "36008": {
+   "nombre_fuente": "Cangas",
+   "censo": 22429,
+   "votantes": 17940,
+   "blancos": 221,
+   "nulos": 178,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 5846
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 5446
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 4370
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 872
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 634
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 199
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 64
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 53
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 48
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 9
+    }
+   ]
+  },
+  "36009": {
+   "nombre_fuente": "Cañiza (A)",
+   "censo": 4313,
+   "votantes": 3157,
+   "blancos": 17,
+   "nulos": 66,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1455
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 866
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 377
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 265
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 48
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 36
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 13
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 8
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 4
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 2
+    }
+   ]
+  },
+  "36010": {
+   "nombre_fuente": "Catoira",
+   "censo": 2779,
+   "votantes": 2339,
+   "blancos": 17,
+   "nulos": 26,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 853
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 741
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 500
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 134
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 36
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 16
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 7
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 6
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 2
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 1
+    }
+   ]
+  },
+  "36902": {
+   "nombre_fuente": "Cerdedo-Cotobade",
+   "censo": 4877,
+   "votantes": 3912,
+   "blancos": 32,
+   "nulos": 41,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1735
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1219
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 462
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 320
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 46
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 36
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 10
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 6
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 5
+    }
+   ]
+  },
+  "36013": {
+   "nombre_fuente": "Covelo",
+   "censo": 2201,
+   "votantes": 1541,
+   "blancos": 11,
+   "nulos": 9,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 670
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 395
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 250
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 130
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 37
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 24
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 12
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 3
+    }
+   ]
+  },
+  "36014": {
+   "nombre_fuente": "Crecente",
+   "censo": 1751,
+   "votantes": 1313,
+   "blancos": 9,
+   "nulos": 10,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 681
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 341
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 170
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 72
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 10
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 5
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 5
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 4
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 4
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 2
+    }
+   ]
+  },
+  "36015": {
+   "nombre_fuente": "Cuntis",
+   "censo": 3852,
+   "votantes": 3041,
+   "blancos": 41,
+   "nulos": 53,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1313
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 964
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 424
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 195
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 23
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 19
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 7
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 1
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 1
+    }
+   ]
+  },
+  "36016": {
+   "nombre_fuente": "Dozón",
+   "censo": 881,
+   "votantes": 661,
+   "blancos": 5,
+   "nulos": 17,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 434
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 103
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 58
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 38
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 3
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 1
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 1
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 1
+    }
+   ]
+  },
+  "36017": {
+   "nombre_fuente": "Estrada (A)",
+   "censo": 16920,
+   "votantes": 13591,
+   "blancos": 138,
+   "nulos": 162,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 6366
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 3814
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 2029
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 776
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 142
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 107
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 18
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 15
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 15
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 9
+    }
+   ]
+  },
+  "36018": {
+   "nombre_fuente": "Forcarei",
+   "censo": 2709,
+   "votantes": 2020,
+   "blancos": 16,
+   "nulos": 20,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1095
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 499
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 211
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 152
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 10
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 9
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 5
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 3
+    }
+   ]
+  },
+  "36019": {
+   "nombre_fuente": "Fornelos de Montes",
+   "censo": 1418,
+   "votantes": 1034,
+   "blancos": 15,
+   "nulos": 10,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 391
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 387
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 111
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 91
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 12
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 10
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 3
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 3
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 1
+    }
+   ]
+  },
+  "36021": {
+   "nombre_fuente": "Gondomar",
+   "censo": 12706,
+   "votantes": 10299,
+   "blancos": 125,
+   "nulos": 170,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 3879
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 3150
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 1590
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 875
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 272
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 139
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 33
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 32
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 25
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 9
+    }
+   ]
+  },
+  "36022": {
+   "nombre_fuente": "Grove (O)",
+   "censo": 8977,
+   "votantes": 7007,
+   "blancos": 57,
+   "nulos": 99,
+   "partidos": [
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 2428
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 2197
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 1439
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 442
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 221
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 72
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 19
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 15
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 13
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 5
+    }
+   ]
+  },
+  "36023": {
+   "nombre_fuente": "Guarda (A)",
+   "censo": 8122,
+   "votantes": 6547,
+   "blancos": 62,
+   "nulos": 78,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 2614
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1780
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 1384
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 432
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 93
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 53
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 21
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 17
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 8
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 5
+    }
+   ]
+  },
+  "36901": {
+   "nombre_fuente": "Illa de Arousa (A)",
+   "censo": 4098,
+   "votantes": 3491,
+   "blancos": 47,
+   "nulos": 62,
+   "partidos": [
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1264
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1168
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 613
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 226
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 43
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 42
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 11
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 8
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 6
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 1
+    }
+   ]
+  },
+  "36024": {
+   "nombre_fuente": "Lalín",
+   "censo": 15734,
+   "votantes": 12755,
+   "blancos": 122,
+   "nulos": 134,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 7217
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 2389
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 1525
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 1140
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 99
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 79
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 14
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 14
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 12
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 10
+    }
+   ]
+  },
+  "36025": {
+   "nombre_fuente": "Lama (A)",
+   "censo": 2103,
+   "votantes": 1424,
+   "blancos": 9,
+   "nulos": 10,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 782
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 268
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 175
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 136
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 24
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 14
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 3
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 2
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 1
+    }
+   ]
+  },
+  "36026": {
+   "nombre_fuente": "Marín",
+   "censo": 19746,
+   "votantes": 15494,
+   "blancos": 203,
+   "nulos": 173,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 6525
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 4419
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 2190
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 1415
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 233
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 202
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 54
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 40
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 31
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 9
+    }
+   ]
+  },
+  "36027": {
+   "nombre_fuente": "Meaño",
+   "censo": 4368,
+   "votantes": 3578,
+   "blancos": 23,
+   "nulos": 43,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1853
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 834
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 469
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 268
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 40
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 33
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 7
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 4
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 4
+    }
+   ]
+  },
+  "36028": {
+   "nombre_fuente": "Meis",
+   "censo": 4015,
+   "votantes": 3248,
+   "blancos": 29,
+   "nulos": 37,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1550
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 921
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 349
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 281
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 34
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 32
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 5
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 4
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 3
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 3
+    }
+   ]
+  },
+  "36029": {
+   "nombre_fuente": "Moaña",
+   "censo": 16404,
+   "votantes": 13376,
+   "blancos": 152,
+   "nulos": 187,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 4541
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 3970
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 3107
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 772
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 376
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 170
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 43
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 28
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 23
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 7
+    }
+   ]
+  },
+  "36031": {
+   "nombre_fuente": "Mondariz-Balneario",
+   "censo": 650,
+   "votantes": 539,
+   "blancos": 10,
+   "nulos": 7,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 204
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 132
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 125
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 43
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 7
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 6
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 2
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 2
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 1
+    }
+   ]
+  },
+  "36030": {
+   "nombre_fuente": "Mondariz",
+   "censo": 3904,
+   "votantes": 3042,
+   "blancos": 23,
+   "nulos": 32,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1166
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 970
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 471
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 239
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 81
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 44
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 10
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 2
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 2
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 2
+    }
+   ]
+  },
+  "36032": {
+   "nombre_fuente": "Moraña",
+   "censo": 3489,
+   "votantes": 2876,
+   "blancos": 27,
+   "nulos": 49,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1392
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 780
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 334
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 244
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 30
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 11
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 3
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 3
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 2
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 1
+    }
+   ]
+  },
+  "36033": {
+   "nombre_fuente": "Mos",
+   "censo": 12513,
+   "votantes": 10337,
+   "blancos": 90,
+   "nulos": 157,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 3789
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 3542
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 1742
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 624
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 168
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 143
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 25
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 24
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 24
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 9
+    }
+   ]
+  },
+  "36034": {
+   "nombre_fuente": "Neves (As)",
+   "censo": 3183,
+   "votantes": 2529,
+   "blancos": 15,
+   "nulos": 31,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1016
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 795
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 382
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 205
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 36
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 26
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 10
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 6
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 4
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 3
+    }
+   ]
+  },
+  "36035": {
+   "nombre_fuente": "Nigrán",
+   "censo": 15096,
+   "votantes": 12166,
+   "blancos": 181,
+   "nulos": 153,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 5285
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 3488
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 1758
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 844
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 269
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 113
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 31
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 24
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 17
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 3
+    }
+   ]
+  },
+  "36036": {
+   "nombre_fuente": "Oia",
+   "censo": 2561,
+   "votantes": 2115,
+   "blancos": 17,
+   "nulos": 28,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 924
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 587
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 310
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 203
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 20
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 19
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 4
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 3
+    }
+   ]
+  },
+  "36037": {
+   "nombre_fuente": "Pazos de Borbén",
+   "censo": 2599,
+   "votantes": 2003,
+   "blancos": 28,
+   "nulos": 31,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 776
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 615
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 295
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 174
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 35
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 28
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 10
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 7
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 4
+    }
+   ]
+  },
+  "36041": {
+   "nombre_fuente": "Poio",
+   "censo": 14153,
+   "votantes": 11435,
+   "blancos": 127,
+   "nulos": 122,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 5157
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 3152
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 1605
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 883
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 182
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 136
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 28
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 19
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 18
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 6
+    }
+   ]
+  },
+  "36043": {
+   "nombre_fuente": "Ponte Caldelas",
+   "censo": 4789,
+   "votantes": 3647,
+   "blancos": 26,
+   "nulos": 43,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1529
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 994
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 534
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 400
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 57
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 38
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 8
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 7
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 6
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 5
+    }
+   ]
+  },
+  "36042": {
+   "nombre_fuente": "Ponteareas",
+   "censo": 18924,
+   "votantes": 14936,
+   "blancos": 146,
+   "nulos": 207,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 5243
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 4845
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 2595
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 1123
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 430
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 208
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 43
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 43
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 40
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 13
+    }
+   ]
+  },
+  "36044": {
+   "nombre_fuente": "Pontecesures",
+   "censo": 2590,
+   "votantes": 2081,
+   "blancos": 12,
+   "nulos": 35,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 905
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 520
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 392
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 148
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 34
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 16
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 10
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 4
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 4
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 1
+    }
+   ]
+  },
+  "36038": {
+   "nombre_fuente": "Pontevedra",
+   "censo": 67493,
+   "votantes": 54909,
+   "blancos": 716,
+   "nulos": 552,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 21761
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 17143
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 9005
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 3691
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 1101
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 508
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 146
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 133
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 121
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 32
+    }
+   ]
+  },
+  "36039": {
+   "nombre_fuente": "Porriño (O)",
+   "censo": 16595,
+   "votantes": 13486,
+   "blancos": 129,
+   "nulos": 201,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 5095
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 4223
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 2175
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 1017
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 363
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 184
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 34
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 33
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 23
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 9
+    }
+   ]
+  },
+  "36040": {
+   "nombre_fuente": "Portas",
+   "censo": 2380,
+   "votantes": 1931,
+   "blancos": 20,
+   "nulos": 21,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 910
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 548
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 261
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 118
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 22
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 22
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 3
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 3
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 2
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 1
+    }
+   ]
+  },
+  "36045": {
+   "nombre_fuente": "Redondela",
+   "censo": 24442,
+   "votantes": 19720,
+   "blancos": 225,
+   "nulos": 267,
+   "partidos": [
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 7246
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 6190
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 3731
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 1212
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 470
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 215
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 51
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 50
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 41
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 22
+    }
+   ]
+  },
+  "36046": {
+   "nombre_fuente": "Ribadumia",
+   "censo": 4180,
+   "votantes": 3467,
+   "blancos": 30,
+   "nulos": 58,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1638
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 933
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 412
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 291
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 46
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 31
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 10
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 9
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 5
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 4
+    }
+   ]
+  },
+  "36047": {
+   "nombre_fuente": "Rodeiro",
+   "censo": 1921,
+   "votantes": 1528,
+   "blancos": 11,
+   "nulos": 13,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 839
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 448
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 109
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 101
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 3
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 3
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 1
+    }
+   ]
+  },
+  "36048": {
+   "nombre_fuente": "Rosal (O)",
+   "censo": 5545,
+   "votantes": 4406,
+   "blancos": 44,
+   "nulos": 72,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1607
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1231
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 926
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 370
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 72
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 58
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 10
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 9
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 6
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 1
+    }
+   ]
+  },
+  "36049": {
+   "nombre_fuente": "Salceda de Caselas",
+   "censo": 7433,
+   "votantes": 6220,
+   "blancos": 76,
+   "nulos": 95,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 2532
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1604
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 1008
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 564
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 180
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 111
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 20
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 15
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 8
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 7
+    }
+   ]
+  },
+  "36050": {
+   "nombre_fuente": "Salvaterra de Miño",
+   "censo": 8429,
+   "votantes": 6707,
+   "blancos": 55,
+   "nulos": 110,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 2300
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 2230
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 1232
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 521
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 121
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 101
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 16
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 10
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 9
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 2
+    }
+   ]
+  },
+  "36051": {
+   "nombre_fuente": "Sanxenxo",
+   "censo": 14930,
+   "votantes": 11779,
+   "blancos": 107,
+   "nulos": 133,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 5718
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 3113
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 1487
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 870
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 168
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 118
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 24
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 19
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 13
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 9
+    }
+   ]
+  },
+  "36052": {
+   "nombre_fuente": "Silleda",
+   "censo": 7133,
+   "votantes": 5696,
+   "blancos": 45,
+   "nulos": 67,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 2859
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1370
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 708
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 491
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 69
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 48
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 13
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 12
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 12
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 2
+    }
+   ]
+  },
+  "36053": {
+   "nombre_fuente": "Soutomaior",
+   "censo": 6143,
+   "votantes": 4957,
+   "blancos": 46,
+   "nulos": 55,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1698
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1393
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 1145
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 437
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 87
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 58
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 15
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 12
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 8
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 3
+    }
+   ]
+  },
+  "36054": {
+   "nombre_fuente": "Tomiño",
+   "censo": 11347,
+   "votantes": 9037,
+   "blancos": 71,
+   "nulos": 114,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 3546
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 2595
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 1573
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 825
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 125
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 105
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 40
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 19
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 15
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 9
+    }
+   ]
+  },
+  "36055": {
+   "nombre_fuente": "Tui",
+   "censo": 13940,
+   "votantes": 11314,
+   "blancos": 109,
+   "nulos": 179,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 4715
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 2993
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 1911
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 1045
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 167
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 120
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 27
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 22
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 18
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 8
+    }
+   ]
+  },
+  "36056": {
+   "nombre_fuente": "Valga",
+   "censo": 4850,
+   "votantes": 3967,
+   "blancos": 34,
+   "nulos": 59,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1994
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 850
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 636
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 288
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 55
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 31
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 8
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 6
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 5
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 1
+    }
+   ]
+  },
+  "36057": {
+   "nombre_fuente": "Vigo",
+   "censo": 236863,
+   "votantes": 189603,
+   "blancos": 2558,
+   "nulos": 1677,
+   "partidos": [
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 68952
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 62361
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 34781
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 11018
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 5013
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 1496
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 611
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 557
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 433
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 146
+    }
+   ]
+  },
+  "36059": {
+   "nombre_fuente": "Vila de Cruces",
+   "censo": 4215,
+   "votantes": 3246,
+   "blancos": 31,
+   "nulos": 34,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1748
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 628
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 461
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 273
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 30
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 25
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 6
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 4
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 4
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 2
+    }
+   ]
+  },
+  "36058": {
+   "nombre_fuente": "Vilaboa",
+   "censo": 4999,
+   "votantes": 3875,
+   "blancos": 58,
+   "nulos": 63,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1460
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1315
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 586
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 262
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 57
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 56
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 7
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 5
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 4
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 2
+    }
+   ]
+  },
+  "36060": {
+   "nombre_fuente": "Vilagarcía de Arousa",
+   "censo": 30994,
+   "votantes": 24582,
+   "blancos": 259,
+   "nulos": 263,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 9678
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 7965
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 3755
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 1649
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 529
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 237
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 99
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 66
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 60
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 22
+    }
+   ]
+  },
+  "36061": {
+   "nombre_fuente": "Vilanova de Arousa",
+   "censo": 8604,
+   "votantes": 7011,
+   "blancos": 63,
+   "nulos": 107,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 3661
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1552
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 875
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 547
+    },
+    {
+     "s": "FRENTE AMPLIO - FRONTE AMPLA",
+     "n": "FRENTE AMPLIO - FRONTE AMPLA",
+     "v": 88
+    },
+    {
+     "s": "SALF",
+     "n": "SE ACABÓ LA FIESTA",
+     "v": 82
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 11
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 11
+    },
+    {
+     "s": "ESCAÑOS EN BLANCO",
+     "n": "ESCANOS EN BRANCO PARA DEIXAR ESCANOS BALEIROS",
+     "v": 10
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 4
+    }
+   ]
+  }
+ }
+}

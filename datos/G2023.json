@@ -1,0 +1,3179 @@
+{
+ "fuente": "Ministerio del Interior, vía resultados por municipio de Grupo Serra (ultimahora.es)",
+ "concellos": {
+  "36020": {
+   "nombre_fuente": "Agolada",
+   "censo": 2093,
+   "votantes": 1584,
+   "blancos": 6,
+   "nulos": 8,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 927
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 373
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 126
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 78
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 63
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 2
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 1
+    }
+   ]
+  },
+  "36001": {
+   "nombre_fuente": "Arbo",
+   "censo": 2426,
+   "votantes": 1883,
+   "blancos": 7,
+   "nulos": 9,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 970
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 493
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 175
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 155
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 62
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 8
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 3
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 1
+    }
+   ]
+  },
+  "36003": {
+   "nombre_fuente": "Baiona",
+   "censo": 10282,
+   "votantes": 7840,
+   "blancos": 48,
+   "nulos": 71,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 3578
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 2134
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 1095
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 525
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 344
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 32
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 7
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 3
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 3
+    }
+   ]
+  },
+  "36002": {
+   "nombre_fuente": "Barro",
+   "censo": 3054,
+   "votantes": 2303,
+   "blancos": 10,
+   "nulos": 22,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1168
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 561
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 231
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 161
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 141
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 5
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 2
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 1
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 1
+    }
+   ]
+  },
+  "36004": {
+   "nombre_fuente": "Bueu",
+   "censo": 10121,
+   "votantes": 7387,
+   "blancos": 66,
+   "nulos": 85,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 3096
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1940
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 1039
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 851
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 259
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 31
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 9
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 6
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 5
+    }
+   ]
+  },
+  "36005": {
+   "nombre_fuente": "Caldas de Reis",
+   "censo": 7995,
+   "votantes": 5829,
+   "blancos": 26,
+   "nulos": 75,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 2621
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1767
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 567
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 484
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 254
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 22
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 7
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 4
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 2
+    }
+   ]
+  },
+  "36006": {
+   "nombre_fuente": "Cambados",
+   "censo": 11467,
+   "votantes": 8799,
+   "blancos": 50,
+   "nulos": 97,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 4263
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 2138
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 944
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 869
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 382
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 38
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 7
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 7
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 4
+    }
+   ]
+  },
+  "36007": {
+   "nombre_fuente": "Campo Lameiro",
+   "censo": 1550,
+   "votantes": 1149,
+   "blancos": 4,
+   "nulos": 17,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 617
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 320
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 69
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 64
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 55
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 2
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 1
+    }
+   ]
+  },
+  "36008": {
+   "nombre_fuente": "Cangas",
+   "censo": 22311,
+   "votantes": 16253,
+   "blancos": 85,
+   "nulos": 188,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 5400
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 4398
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 3207
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 2302
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 541
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 73
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 27
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 21
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 11
+    }
+   ]
+  },
+  "36009": {
+   "nombre_fuente": "Cañiza (A)",
+   "censo": 4342,
+   "votantes": 2971,
+   "blancos": 10,
+   "nulos": 37,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1502
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 872
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 219
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 156
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 152
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 14
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 5
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 2
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 2
+    }
+   ]
+  },
+  "36010": {
+   "nombre_fuente": "Catoira",
+   "censo": 2799,
+   "votantes": 2187,
+   "blancos": 6,
+   "nulos": 17,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 778
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 677
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 381
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 251
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 60
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 9
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 4
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 3
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 1
+    }
+   ]
+  },
+  "36902": {
+   "nombre_fuente": "Cerdedo-Cotobade",
+   "censo": 4962,
+   "votantes": 3771,
+   "blancos": 16,
+   "nulos": 35,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1834
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1092
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 333
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 269
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 173
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 11
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 6
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 2
+    }
+   ]
+  },
+  "36013": {
+   "nombre_fuente": "Covelo",
+   "censo": 2200,
+   "votantes": 1435,
+   "blancos": 8,
+   "nulos": 11,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 728
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 337
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 144
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 122
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 70
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 10
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 4
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 1
+    }
+   ]
+  },
+  "36014": {
+   "nombre_fuente": "Crecente",
+   "censo": 1829,
+   "votantes": 1371,
+   "blancos": 3,
+   "nulos": 11,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 792
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 351
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 94
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 74
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 38
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 4
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 2
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 2
+    }
+   ]
+  },
+  "36015": {
+   "nombre_fuente": "Cuntis",
+   "censo": 3948,
+   "votantes": 2905,
+   "blancos": 14,
+   "nulos": 40,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1276
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 913
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 282
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 254
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 110
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 7
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 4
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 3
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 2
+    }
+   ]
+  },
+  "36016": {
+   "nombre_fuente": "Dozón",
+   "censo": 976,
+   "votantes": 699,
+   "blancos": 3,
+   "nulos": 6,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 486
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 105
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 51
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 26
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 22
+    }
+   ]
+  },
+  "36017": {
+   "nombre_fuente": "Estrada (A)",
+   "censo": 17049,
+   "votantes": 12673,
+   "blancos": 61,
+   "nulos": 128,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 6144
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 3578
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 1230
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 1033
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 443
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 22
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 17
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 12
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 5
+    }
+   ]
+  },
+  "36018": {
+   "nombre_fuente": "Forcarei",
+   "censo": 2871,
+   "votantes": 2041,
+   "blancos": 6,
+   "nulos": 12,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1066
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 592
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 161
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 106
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 90
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 7
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 1
+    }
+   ]
+  },
+  "36019": {
+   "nombre_fuente": "Fornelos de Montes",
+   "censo": 1464,
+   "votantes": 998,
+   "blancos": 6,
+   "nulos": 11,
+   "partidos": [
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 429
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 359
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 75
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 70
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 43
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 3
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 1
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 1
+    }
+   ]
+  },
+  "36021": {
+   "nombre_fuente": "Gondomar",
+   "censo": 12548,
+   "votantes": 9321,
+   "blancos": 68,
+   "nulos": 111,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 3821
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 2716
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 1282
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 736
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 506
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 57
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 13
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 8
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 3
+    }
+   ]
+  },
+  "36022": {
+   "nombre_fuente": "Grove (O)",
+   "censo": 9051,
+   "votantes": 6412,
+   "blancos": 42,
+   "nulos": 77,
+   "partidos": [
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 2098
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1967
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 1150
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 756
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 275
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 31
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 9
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 5
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 2
+    }
+   ]
+  },
+  "36023": {
+   "nombre_fuente": "Guarda (A)",
+   "censo": 8117,
+   "votantes": 6093,
+   "blancos": 28,
+   "nulos": 67,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 2596
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1504
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 830
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 811
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 219
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 26
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 5
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 4
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 3
+    }
+   ]
+  },
+  "36901": {
+   "nombre_fuente": "Illa de Arousa (A)",
+   "censo": 4138,
+   "votantes": 3214,
+   "blancos": 23,
+   "nulos": 31,
+   "partidos": [
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1153
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1054
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 453
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 348
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 136
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 6
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 4
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 3
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 3
+    }
+   ]
+  },
+  "36024": {
+   "nombre_fuente": "Lalín",
+   "censo": 15998,
+   "votantes": 12261,
+   "blancos": 67,
+   "nulos": 130,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 7200
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 2436
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 1119
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 644
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 617
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 31
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 12
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 3
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 2
+    }
+   ]
+  },
+  "36025": {
+   "nombre_fuente": "Lama (A)",
+   "censo": 2202,
+   "votantes": 1458,
+   "blancos": 6,
+   "nulos": 11,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 908
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 249
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 100
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 98
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 79
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 4
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 2
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 1
+    }
+   ]
+  },
+  "36026": {
+   "nombre_fuente": "Marín",
+   "censo": 19883,
+   "votantes": 13967,
+   "blancos": 100,
+   "nulos": 158,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 6163
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 3834
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 1527
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 1098
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 956
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 85
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 25
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 14
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 7
+    }
+   ]
+  },
+  "36027": {
+   "nombre_fuente": "Meaño",
+   "censo": 4374,
+   "votantes": 3347,
+   "blancos": 12,
+   "nulos": 34,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1863
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 772
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 285
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 213
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 151
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 10
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 4
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 2
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 1
+    }
+   ]
+  },
+  "36028": {
+   "nombre_fuente": "Meis",
+   "censo": 3992,
+   "votantes": 3058,
+   "blancos": 19,
+   "nulos": 28,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1554
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 913
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 206
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 199
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 131
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 3
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 3
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 1
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 1
+    }
+   ]
+  },
+  "36029": {
+   "nombre_fuente": "Moaña",
+   "censo": 16218,
+   "votantes": 12067,
+   "blancos": 60,
+   "nulos": 141,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 4114
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 3381
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 2021
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 1846
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 425
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 49
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 11
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 11
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 8
+    }
+   ]
+  },
+  "36031": {
+   "nombre_fuente": "Mondariz-Balneario",
+   "censo": 597,
+   "votantes": 480,
+   "blancos": 4,
+   "nulos": 4,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 195
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 104
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 93
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 38
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 35
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 5
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 1
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 1
+    }
+   ]
+  },
+  "36030": {
+   "nombre_fuente": "Mondariz",
+   "censo": 3876,
+   "votantes": 2777,
+   "blancos": 13,
+   "nulos": 21,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1164
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 783
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 344
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 284
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 145
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 12
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 6
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 4
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 1
+    }
+   ]
+  },
+  "36032": {
+   "nombre_fuente": "Moraña",
+   "censo": 3486,
+   "votantes": 2699,
+   "blancos": 15,
+   "nulos": 25,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1359
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 704
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 293
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 160
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 129
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 7
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 6
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 1
+    }
+   ]
+  },
+  "36033": {
+   "nombre_fuente": "Mos",
+   "censo": 12333,
+   "votantes": 9481,
+   "blancos": 60,
+   "nulos": 128,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 3629
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 3091
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 1267
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 896
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 355
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 34
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 9
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 6
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 6
+    }
+   ]
+  },
+  "36034": {
+   "nombre_fuente": "Neves (As)",
+   "censo": 3215,
+   "votantes": 2365,
+   "blancos": 10,
+   "nulos": 25,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1061
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 694
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 262
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 191
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 101
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 14
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 3
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 2
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 2
+    }
+   ]
+  },
+  "36035": {
+   "nombre_fuente": "Nigrán",
+   "censo": 14960,
+   "votantes": 11160,
+   "blancos": 72,
+   "nulos": 123,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 4787
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 3339
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 1412
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 797
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 551
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 43
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 23
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 11
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 2
+    }
+   ]
+  },
+  "36036": {
+   "nombre_fuente": "Oia",
+   "censo": 2596,
+   "votantes": 1973,
+   "blancos": 6,
+   "nulos": 12,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 912
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 568
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 188
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 182
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 91
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 10
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 2
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 1
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 1
+    }
+   ]
+  },
+  "36037": {
+   "nombre_fuente": "Pazos de Borbén",
+   "censo": 2559,
+   "votantes": 1859,
+   "blancos": 17,
+   "nulos": 17,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 752
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 471
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 241
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 214
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 119
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 18
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 6
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 3
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 1
+    }
+   ]
+  },
+  "36041": {
+   "nombre_fuente": "Poio",
+   "censo": 14030,
+   "votantes": 10323,
+   "blancos": 74,
+   "nulos": 85,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 4880
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 2729
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 1093
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 765
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 628
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 47
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 10
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 9
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 3
+    }
+   ]
+  },
+  "36043": {
+   "nombre_fuente": "Ponte Caldelas",
+   "censo": 4711,
+   "votantes": 3379,
+   "blancos": 18,
+   "nulos": 43,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1466
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 903
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 342
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 322
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 249
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 22
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 6
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 5
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 3
+    }
+   ]
+  },
+  "36042": {
+   "nombre_fuente": "Ponteareas",
+   "censo": 18518,
+   "votantes": 13337,
+   "blancos": 87,
+   "nulos": 154,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 4952
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 4113
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 2020
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 1287
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 588
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 70
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 38
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 15
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 13
+    }
+   ]
+  },
+  "36044": {
+   "nombre_fuente": "Pontecesures",
+   "censo": 2600,
+   "votantes": 1872,
+   "blancos": 9,
+   "nulos": 20,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 832
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 439
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 257
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 218
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 83
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 8
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 3
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 2
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 1
+    }
+   ]
+  },
+  "36038": {
+   "nombre_fuente": "Pontevedra",
+   "censo": 66534,
+   "votantes": 50144,
+   "blancos": 373,
+   "nulos": 426,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 19801
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 15881
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 6336
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 4397
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 2526
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 256
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 80
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 45
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 23
+    }
+   ]
+  },
+  "36039": {
+   "nombre_fuente": "Porriño (O)",
+   "censo": 16105,
+   "votantes": 11908,
+   "blancos": 62,
+   "nulos": 174,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 4781
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 3430
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 1731
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 1043
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 587
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 62
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 16
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 15
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 7
+    }
+   ]
+  },
+  "36040": {
+   "nombre_fuente": "Portas",
+   "censo": 2415,
+   "votantes": 1790,
+   "blancos": 9,
+   "nulos": 15,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 900
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 489
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 145
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 143
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 79
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 6
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 4
+    }
+   ]
+  },
+  "36045": {
+   "nombre_fuente": "Redondela",
+   "censo": 24385,
+   "votantes": 18000,
+   "blancos": 98,
+   "nulos": 213,
+   "partidos": [
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 6454
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 5812
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 2617
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 1947
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 731
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 82
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 20
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 13
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 13
+    }
+   ]
+  },
+  "36046": {
+   "nombre_fuente": "Ribadumia",
+   "censo": 4170,
+   "votantes": 3240,
+   "blancos": 15,
+   "nulos": 38,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1608
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 867
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 258
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 225
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 207
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 16
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 3
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 2
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 1
+    }
+   ]
+  },
+  "36047": {
+   "nombre_fuente": "Rodeiro",
+   "censo": 2069,
+   "votantes": 1530,
+   "blancos": 1,
+   "nulos": 4,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 843
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 449
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 104
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 75
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 50
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 4
+    }
+   ]
+  },
+  "36048": {
+   "nombre_fuente": "Rosal (O)",
+   "censo": 5441,
+   "votantes": 3994,
+   "blancos": 27,
+   "nulos": 53,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1593
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1102
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 510
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 502
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 166
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 21
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 11
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 7
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 2
+    }
+   ]
+  },
+  "36049": {
+   "nombre_fuente": "Salceda de Caselas",
+   "censo": 7230,
+   "votantes": 5476,
+   "blancos": 32,
+   "nulos": 78,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 2382
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1273
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 814
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 537
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 319
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 20
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 11
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 6
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 4
+    }
+   ]
+  },
+  "36050": {
+   "nombre_fuente": "Salvaterra de Miño",
+   "censo": 8008,
+   "votantes": 5897,
+   "blancos": 37,
+   "nulos": 82,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 2130
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1934
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 680
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 675
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 323
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 23
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 8
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 3
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 2
+    }
+   ]
+  },
+  "36051": {
+   "nombre_fuente": "Sanxenxo",
+   "censo": 14763,
+   "votantes": 10789,
+   "blancos": 85,
+   "nulos": 101,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 5346
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 2808
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 998
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 807
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 568
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 47
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 22
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 5
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 2
+    }
+   ]
+  },
+  "36052": {
+   "nombre_fuente": "Silleda",
+   "censo": 7206,
+   "votantes": 5267,
+   "blancos": 20,
+   "nulos": 55,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 2769
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1365
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 430
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 385
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 217
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 11
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 7
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 4
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 4
+    }
+   ]
+  },
+  "36053": {
+   "nombre_fuente": "Soutomaior",
+   "censo": 6018,
+   "votantes": 4456,
+   "blancos": 24,
+   "nulos": 52,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1630
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1165
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 850
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 475
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 231
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 16
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 6
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 4
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 3
+    }
+   ]
+  },
+  "36054": {
+   "nombre_fuente": "Tomiño",
+   "censo": 11363,
+   "votantes": 8190,
+   "blancos": 51,
+   "nulos": 109,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 3345
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 2368
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 980
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 864
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 423
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 27
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 12
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 6
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 5
+    }
+   ]
+  },
+  "36055": {
+   "nombre_fuente": "Tui",
+   "censo": 13754,
+   "votantes": 10229,
+   "blancos": 74,
+   "nulos": 130,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 4444
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 2772
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 1100
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 1081
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 567
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 41
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 9
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 7
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 4
+    }
+   ]
+  },
+  "36056": {
+   "nombre_fuente": "Valga",
+   "censo": 4858,
+   "votantes": 3705,
+   "blancos": 20,
+   "nulos": 40,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1974
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 823
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 352
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 346
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 130
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 10
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 6
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 2
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 2
+    }
+   ]
+  },
+  "36057": {
+   "nombre_fuente": "Vigo",
+   "censo": 236121,
+   "votantes": 172518,
+   "blancos": 1345,
+   "nulos": 1588,
+   "partidos": [
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 63776
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 53668
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 27977
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 14561
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 7979
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 1024
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 272
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 168
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 160
+    }
+   ]
+  },
+  "36059": {
+   "nombre_fuente": "Vila de Cruces",
+   "censo": 4412,
+   "votantes": 3119,
+   "blancos": 28,
+   "nulos": 23,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1749
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 628
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 338
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 173
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 170
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 7
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 2
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 1
+    }
+   ]
+  },
+  "36058": {
+   "nombre_fuente": "Vilaboa",
+   "censo": 5002,
+   "votantes": 3500,
+   "blancos": 33,
+   "nulos": 47,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1378
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1245
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 339
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 316
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 123
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 10
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 4
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 3
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 2
+    }
+   ]
+  },
+  "36060": {
+   "nombre_fuente": "Vilagarcía de Arousa",
+   "censo": 30541,
+   "votantes": 22029,
+   "blancos": 161,
+   "nulos": 226,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 8739
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 7055
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 2804
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 1870
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 973
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 120
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 53
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 14
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 14
+    }
+   ]
+  },
+  "36061": {
+   "nombre_fuente": "Vilanova de Arousa",
+   "censo": 8559,
+   "votantes": 6533,
+   "blancos": 26,
+   "nulos": 74,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 3613
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1444
+    },
+    {
+     "s": "SUMAR",
+     "n": "SUMAR GALICIA",
+     "v": 512
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 431
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 366
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DOS TRABALLADORES DE GALIZA",
+     "v": 32
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 25
+    },
+    {
+     "s": "RECORTES CERO",
+     "n": "RECORTES CERO",
+     "v": 8
+    },
+    {
+     "s": "FO",
+     "n": "FRENTE OBRERO",
+     "v": 2
+    }
+   ]
+  }
+ }
+}

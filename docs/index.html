@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Municipales 2027 · Provincia de Pontevedra</title>
+<link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+<header class="cabecera">
+  <div>
+    <h1>Municipales 2027 · Provincia de Pontevedra</h1>
+    <p class="sub">Resultados de los 61 concellos y cálculo de lo necesario para obtener concejales</p>
+  </div>
+</header>
+
+<section class="controles" aria-label="Escenario">
+  <label>Base municipal
+    <select id="base"></select>
+  </label>
+  <label>Voto de referencia de Vox
+    <select id="ref"></select>
+  </label>
+  <label class="ret">Retención: <strong id="retTxt">100 %</strong>
+    <input type="range" id="ret" min="10" max="150" step="5" value="100">
+  </label>
+  <label class="chk"><input type="checkbox" id="partic" checked>
+    Ajustar a la participación de las municipales
+  </label>
+  <label class="chk"><input type="checkbox" id="ajuste">
+    Mover también a los demás partidos según el cambio entre generales
+  </label>
+</section>
+
+<section class="resumen" id="resumen" aria-live="polite"></section>
+
+<main class="principal">
+  <section class="mapa-caja">
+    <h2>¿Qué retención hace falta para entrar?</h2>
+    <p class="nota">Porcentaje del voto de referencia que habría que mantener para sacar el primer concejal. Cuanto más bajo, más fácil.</p>
+    <div class="mapa-wrap">
+      <svg id="mapa" role="img" aria-label="Mapa de los concellos de Pontevedra"></svg>
+      <div id="tip" class="tip" hidden></div>
+    </div>
+    <div id="leyenda" class="leyenda"></div>
+  </section>
+  <section class="ficha" id="ficha">
+    <p class="vacio">Elige un concello en el mapa o en la tabla.</p>
+  </section>
+</main>
+
+<section class="tabla-caja">
+  <div class="tabla-cab">
+    <h2>Todos los concellos</h2>
+    <input type="search" id="buscar" placeholder="Buscar concello…" aria-label="Buscar concello">
+  </div>
+  <div class="tabla-scroll">
+    <table id="tabla"></table>
+  </div>
+</section>
+
+<footer class="pie">
+  <p><strong>Cómo se calcula.</strong> Concejales por población según el art. 179 de la LOREG con el padrón a 1 de enero de <span id="anioPob"></span> (INE).
+  Reparto por D'Hondt con barrera del 5 % de los votos válidos (a candidaturas más blancos). Para el escenario se toman los demás partidos
+  tal como quedaron en la base municipal y a Vox se le asigna su voto en la elección de referencia multiplicado por la retención.
+  Con el ajuste de participación (activado por defecto) ese voto se escala antes al número de votantes que hubo en la base municipal,
+  porque en las municipales vota menos gente que en las generales: la retención mide entonces la parte de su electorado que Vox conserva.
+  Es una estimación, no una predicción.</p>
+  <p>Fuentes: municipales, resúmenes oficiales de la Junta Electoral Central en el BOE (BOE-A-2019-13263 y BOE-A-2023-21146);
+  generales, datos del Ministerio del Interior por municipio publicados por Grupo Serra (ultimahora.es); población, padrón del INE;
+  mapa, límites municipales del IGN.</p>
+</footer>
+
+<script src="app.js?v=4"></script>
+</body>
+</html>

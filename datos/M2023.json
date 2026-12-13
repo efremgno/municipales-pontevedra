@@ -1,0 +1,2093 @@
+{
+ "fuente": "BOE BOE-A-2023-21146 (Junta Electoral Central)",
+ "url": "https://www.boe.es/boe/dias/2023/10/12/pdfs/BOE-A-2023-21146.pdf",
+ "concellos": {
+  "36006": {
+   "nombre_fuente": "CAMBADOS",
+   "censo": 11485,
+   "votantes": 8145,
+   "blancos": 82,
+   "nulos": 125,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 3387,
+     "e": 8
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1776,
+     "e": 4
+    },
+    {
+     "s": "SC",
+     "n": "SOMOS CAMBADOS",
+     "v": 980,
+     "e": 2
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 865,
+     "e": 2
+    },
+    {
+     "s": "CAMBA PODE",
+     "n": "CAMBADOS PODE",
+     "v": 813,
+     "e": 1
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 117
+    }
+   ],
+   "concejales": 17
+  },
+  "36022": {
+   "nombre_fuente": "GROVE, O",
+   "censo": 9106,
+   "votantes": 5814,
+   "blancos": 92,
+   "nulos": 140,
+   "partidos": [
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 2225,
+     "e": 8
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1259,
+     "e": 4
+    },
+    {
+     "s": "EU",
+     "n": "ESQUERDA UNIDA",
+     "v": 1002,
+     "e": 3
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 814,
+     "e": 2
+    },
+    {
+     "s": "PG",
+     "n": "PARTIDO GALEGUISTA",
+     "v": 197
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 85
+    }
+   ],
+   "concejales": 17
+  },
+  "36901": {
+   "nombre_fuente": "ILLA DE AROUSA, A",
+   "censo": 4145,
+   "votantes": 3412,
+   "blancos": 12,
+   "nulos": 62,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1449,
+     "e": 5
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 964,
+     "e": 3
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 925,
+     "e": 3
+    }
+   ],
+   "concejales": 11
+  },
+  "36027": {
+   "nombre_fuente": "MEAÑO",
+   "censo": 4377,
+   "votantes": 3467,
+   "blancos": 19,
+   "nulos": 23,
+   "partidos": [
+    {
+     "s": "VEDM",
+     "n": "VECIÑOS DE MEAÑO",
+     "v": 1964,
+     "e": 8
+    },
+    {
+     "s": "MI",
+     "n": "AGRUPACION DE ELECTORES VECIÑAL MEAÑO INDEPENDIENTE",
+     "v": 713,
+     "e": 3
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 286,
+     "e": 1
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 250,
+     "e": 1
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 212
+    }
+   ],
+   "concejales": 13
+  },
+  "36028": {
+   "nombre_fuente": "MEIS",
+   "censo": 4020,
+   "votantes": 3047,
+   "blancos": 23,
+   "nulos": 37,
+   "partidos": [
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1434,
+     "e": 6
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1163,
+     "e": 4
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 300,
+     "e": 1
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 90
+    }
+   ],
+   "concejales": 11
+  },
+  "36046": {
+   "nombre_fuente": "RIBADUMIA",
+   "censo": 4206,
+   "votantes": 3223,
+   "blancos": 30,
+   "nulos": 79,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1587,
+     "e": 7
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 630,
+     "e": 3
+    },
+    {
+     "s": "PX'S",
+     "n": "PARTIDO INDEPENDIENTE XUNTOS POR GALICIA",
+     "v": 392,
+     "e": 1
+    },
+    {
+     "s": "SOMOS RIBADUMIA",
+     "n": "SOMOS RIBADUMIA",
+     "v": 290,
+     "e": 1
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 215,
+     "e": 1
+    }
+   ],
+   "concejales": 13
+  },
+  "36051": {
+   "nombre_fuente": "SANXENXO",
+   "censo": 14825,
+   "votantes": 8919,
+   "blancos": 182,
+   "nulos": 245,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 4857,
+     "e": 10
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 2042,
+     "e": 4
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 1479,
+     "e": 3
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 114
+    }
+   ],
+   "concejales": 17
+  },
+  "36060": {
+   "nombre_fuente": "VILAGARCÍA DE AROUSA",
+   "censo": 30606,
+   "votantes": 17890,
+   "blancos": 227,
+   "nulos": 314,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 6378,
+     "e": 9
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 6340,
+     "e": 9
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 2097,
+     "e": 2
+    },
+    {
+     "s": "EU",
+     "n": "ESQUERDA UNIDA",
+     "v": 1092,
+     "e": 1
+    },
+    {
+     "s": "PODEMOS - AV",
+     "n": "PODEMOS - MAREA DA VILA - ALIANZA VERDE",
+     "v": 852
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 590
+    }
+   ],
+   "concejales": 21
+  },
+  "36061": {
+   "nombre_fuente": "VILANOVA DE AROUSA",
+   "censo": 8592,
+   "votantes": 6092,
+   "blancos": 76,
+   "nulos": 135,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 3638,
+     "e": 12
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1065,
+     "e": 3
+    },
+    {
+     "s": "RVA",
+     "n": "RENOVA VILANOVA DE AROUSA",
+     "v": 599,
+     "e": 1
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 579,
+     "e": 1
+    }
+   ],
+   "concejales": 17
+  },
+  "36017": {
+   "nombre_fuente": "ESTRADA, A",
+   "censo": 17072,
+   "votantes": 12141,
+   "blancos": 129,
+   "nulos": 215,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 6876,
+     "e": 13
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 2948,
+     "e": 5
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 1327,
+     "e": 2
+    },
+    {
+     "s": "MOVETE",
+     "n": "MOVEMENTO VECIÑAL ESTRADENSE",
+     "v": 646,
+     "e": 1
+    }
+   ],
+   "concejales": 21
+  },
+  "36018": {
+   "nombre_fuente": "FORCAREI",
+   "censo": 2880,
+   "votantes": 2258,
+   "blancos": 12,
+   "nulos": 20,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1082,
+     "e": 5
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 932,
+     "e": 5
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 212,
+     "e": 1
+    }
+   ],
+   "concejales": 11
+  },
+  "36020": {
+   "nombre_fuente": "AGOLADA",
+   "censo": 2090,
+   "votantes": 1813,
+   "blancos": 6,
+   "nulos": 17,
+   "partidos": [
+    {
+     "s": "PAYJ",
+     "n": "PARTIDO ANTICORRUPCIÓN Y JUSTICIA",
+     "v": 889,
+     "e": 6
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 696,
+     "e": 4
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 142,
+     "e": 1
+    },
+    {
+     "s": "AGRUPACION RURAL",
+     "n": "AGRUPACION RURAL",
+     "v": 32
+    },
+    {
+     "s": "XXA",
+     "n": "XUNT@S X AGOLADA",
+     "v": 31
+    }
+   ],
+   "concejales": 11
+  },
+  "36016": {
+   "nombre_fuente": "DOZÓN",
+   "censo": 977,
+   "votantes": 765,
+   "blancos": 8,
+   "nulos": 7,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 588,
+     "e": 7
+    },
+    {
+     "s": "UCIN",
+     "n": "UNION DE CIUDADANOS INDEPENDIENTES",
+     "v": 84,
+     "e": 1
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 78,
+     "e": 1
+    }
+   ],
+   "concejales": 9
+  },
+  "36024": {
+   "nombre_fuente": "LALÍN",
+   "censo": 16109,
+   "votantes": 12362,
+   "blancos": 113,
+   "nulos": 205,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 6459,
+     "e": 12
+    },
+    {
+     "s": "CXG",
+     "n": "COMPROMISO POR GALICIA",
+     "v": 2306,
+     "e": 4
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 2032,
+     "e": 3
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 1247,
+     "e": 2
+    }
+   ],
+   "concejales": 21
+  },
+  "36047": {
+   "nombre_fuente": "RODEIRO",
+   "censo": 2063,
+   "votantes": 1810,
+   "blancos": 1,
+   "nulos": 18,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 773,
+     "e": 5
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 651,
+     "e": 4
+    },
+    {
+     "s": "UXR",
+     "n": "UNIDADE POR RODEIRO",
+     "v": 367,
+     "e": 2
+    }
+   ],
+   "concejales": 11
+  },
+  "36052": {
+   "nombre_fuente": "SILLEDA",
+   "censo": 7255,
+   "votantes": 5273,
+   "blancos": 38,
+   "nulos": 99,
+   "partidos": [
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 2357,
+     "e": 6
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 2065,
+     "e": 5
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 714,
+     "e": 2
+    }
+   ],
+   "concejales": 13
+  },
+  "36059": {
+   "nombre_fuente": "VILA DE CRUCES",
+   "censo": 4441,
+   "votantes": 3421,
+   "blancos": 18,
+   "nulos": 36,
+   "partidos": [
+    {
+     "s": "XPC",
+     "n": "XUNTOS POLO NOSO CONCELLO",
+     "v": 1425,
+     "e": 6
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 865,
+     "e": 4
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 593,
+     "e": 2
+    },
+    {
+     "s": "A",
+     "n": "NOVA ALTERNATIVA",
+     "v": 356,
+     "e": 1
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 128
+    }
+   ],
+   "concejales": 13
+  },
+  "36001": {
+   "nombre_fuente": "ARBO",
+   "censo": 2473,
+   "votantes": 2101,
+   "blancos": 13,
+   "nulos": 21,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1282,
+     "e": 8
+    },
+    {
+     "s": "AGRELAR",
+     "n": "AGRUPACIÓN DE ELECTORES POR ARBO",
+     "v": 427,
+     "e": 2
+    },
+    {
+     "s": "IPPA",
+     "n": "INDEPENDIENTES PARA PROGRESO POR ARBO",
+     "v": 212,
+     "e": 1
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 146
+    }
+   ],
+   "concejales": 11
+  },
+  "36009": {
+   "nombre_fuente": "CAÑIZA, A",
+   "censo": 4376,
+   "votantes": 3252,
+   "blancos": 23,
+   "nulos": 71,
+   "partidos": [
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1613,
+     "e": 7
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1464,
+     "e": 6
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 81
+    }
+   ],
+   "concejales": 13
+  },
+  "36013": {
+   "nombre_fuente": "COVELO",
+   "censo": 2241,
+   "votantes": 1349,
+   "blancos": 17,
+   "nulos": 17,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 906,
+     "e": 8
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 275,
+     "e": 2
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 134,
+     "e": 1
+    }
+   ],
+   "concejales": 11
+  },
+  "36014": {
+   "nombre_fuente": "CRECENTE",
+   "censo": 1891,
+   "votantes": 1446,
+   "blancos": 17,
+   "nulos": 18,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1104,
+     "e": 7
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 156,
+     "e": 1
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 151,
+     "e": 1
+    }
+   ],
+   "concejales": 9
+  },
+  "36030": {
+   "nombre_fuente": "MONDARIZ",
+   "censo": 3905,
+   "votantes": 2848,
+   "blancos": 20,
+   "nulos": 29,
+   "partidos": [
+    {
+     "s": "APORM",
+     "n": "ALTERNATIVA POR MONDARIZ",
+     "v": 1077,
+     "e": 5
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 738,
+     "e": 3
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 570,
+     "e": 2
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 341,
+     "e": 1
+    },
+    {
+     "s": "MST",
+     "n": "MONDARIZ SOMOS TODOS",
+     "v": 73
+    }
+   ],
+   "concejales": 11
+  },
+  "36031": {
+   "nombre_fuente": "MONDARIZ-BALNEARIO",
+   "censo": 603,
+   "votantes": 497,
+   "blancos": 4,
+   "nulos": 4,
+   "partidos": [
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 306,
+     "e": 5
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 131,
+     "e": 2
+    },
+    {
+     "s": "INDEPENDIENTES POR MONDARIZ BALNEARIO",
+     "n": "INDEPENDIENTES POR MONDARIZ BALNEARIO",
+     "v": 27
+    },
+    {
+     "s": "SAIDOIRO",
+     "n": "SAIDOIRO POR MONDARIZ BALNEARIO",
+     "v": 25
+    }
+   ],
+   "concejales": 7
+  },
+  "36034": {
+   "nombre_fuente": "NEVES, AS",
+   "censo": 3246,
+   "votantes": 2425,
+   "blancos": 23,
+   "nulos": 31,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1071,
+     "e": 6
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 709,
+     "e": 3
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 297,
+     "e": 1
+    },
+    {
+     "s": "AENE",
+     "n": "AGRUPACIÓN DE ELECTORES DE AS NEVES",
+     "v": 294,
+     "e": 1
+    }
+   ],
+   "concejales": 11
+  },
+  "36042": {
+   "nombre_fuente": "PONTEAREAS",
+   "censo": 18577,
+   "votantes": 12555,
+   "blancos": 125,
+   "nulos": 173,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 3759,
+     "e": 7
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 3403,
+     "e": 6
+    },
+    {
+     "s": "ACIP",
+     "n": "ALTERNATIVA CIUDADANA DE PONTEAREAS",
+     "v": 1998,
+     "e": 4
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1384,
+     "e": 2
+    },
+    {
+     "s": "IP",
+     "n": "INDEPENDIENTES PONTEAREAS",
+     "v": 898,
+     "e": 1
+    },
+    {
+     "s": "PEC",
+     "n": "PONTEAREAS EN COMÚN",
+     "v": 815,
+     "e": 1
+    }
+   ],
+   "concejales": 21
+  },
+  "36050": {
+   "nombre_fuente": "SALVATERRA DE MIÑO",
+   "censo": 8149,
+   "votantes": 5726,
+   "blancos": 53,
+   "nulos": 86,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 2744,
+     "e": 9
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1476,
+     "e": 4
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 1263,
+     "e": 4
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 104
+    }
+   ],
+   "concejales": 17
+  },
+  "36002": {
+   "nombre_fuente": "BARRO",
+   "censo": 3049,
+   "votantes": 2285,
+   "blancos": 22,
+   "nulos": 24,
+   "partidos": [
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 967,
+     "e": 5
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 574,
+     "e": 3
+    },
+    {
+     "s": "PX'S",
+     "n": "PARTIDO INDEPENDIENTE XUNTOS POR GALICIA",
+     "v": 478,
+     "e": 2
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 220,
+     "e": 1
+    }
+   ],
+   "concejales": 11
+  },
+  "36004": {
+   "nombre_fuente": "BUEU",
+   "censo": 10134,
+   "votantes": 6355,
+   "blancos": 113,
+   "nulos": 122,
+   "partidos": [
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 2778,
+     "e": 8
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 2593,
+     "e": 7
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 749,
+     "e": 2
+    }
+   ],
+   "concejales": 17
+  },
+  "36005": {
+   "nombre_fuente": "CALDAS DE REIS",
+   "censo": 8008,
+   "votantes": 5636,
+   "blancos": 80,
+   "nulos": 138,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 2618,
+     "e": 6
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1963,
+     "e": 5
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 837,
+     "e": 2
+    }
+   ],
+   "concejales": 13
+  },
+  "36007": {
+   "nombre_fuente": "CAMPO LAMEIRO",
+   "censo": 1555,
+   "votantes": 1197,
+   "blancos": 9,
+   "nulos": 20,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 629,
+     "e": 5
+    },
+    {
+     "s": "PORVIR",
+     "n": "PORVIR",
+     "v": 327,
+     "e": 3
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 164,
+     "e": 1
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 48
+    }
+   ],
+   "concejales": 9
+  },
+  "36008": {
+   "nombre_fuente": "CANGAS",
+   "censo": 22396,
+   "votantes": 13775,
+   "blancos": 204,
+   "nulos": 225,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 5908,
+     "e": 10
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 3494,
+     "e": 6
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1917,
+     "e": 3
+    },
+    {
+     "s": "AV",
+     "n": "ALTERNATIVA DOS VECIÑOS",
+     "v": 863,
+     "e": 1
+    },
+    {
+     "s": "EU",
+     "n": "ESQUERDA UNIDA",
+     "v": 679,
+     "e": 1
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 281
+    },
+    {
+     "s": "C&U",
+     "n": "CANGAS UNIDO",
+     "v": 204
+    }
+   ],
+   "concejales": 21
+  },
+  "36010": {
+   "nombre_fuente": "CATOIRA",
+   "censo": 2809,
+   "votantes": 2278,
+   "blancos": 35,
+   "nulos": 64,
+   "partidos": [
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 1082,
+     "e": 6
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 660,
+     "e": 3
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 437,
+     "e": 2
+    }
+   ],
+   "concejales": 11
+  },
+  "36902": {
+   "nombre_fuente": "CERDEDO-COTOBADE",
+   "censo": 5004,
+   "votantes": 3734,
+   "blancos": 23,
+   "nulos": 55,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 2532,
+     "e": 10
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 716,
+     "e": 2
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 408,
+     "e": 1
+    }
+   ],
+   "concejales": 13
+  },
+  "36015": {
+   "nombre_fuente": "CUNTIS",
+   "censo": 3960,
+   "votantes": 2858,
+   "blancos": 43,
+   "nulos": 60,
+   "partidos": [
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1277,
+     "e": 5
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1131,
+     "e": 5
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 347,
+     "e": 1
+    }
+   ],
+   "concejales": 11
+  },
+  "36019": {
+   "nombre_fuente": "FORNELOS DE MONTES",
+   "censo": 1474,
+   "votantes": 1120,
+   "blancos": 13,
+   "nulos": 10,
+   "partidos": [
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 650,
+     "e": 5
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 337,
+     "e": 3
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 110,
+     "e": 1
+    }
+   ],
+   "concejales": 9
+  },
+  "36025": {
+   "nombre_fuente": "LAMA, A",
+   "censo": 2240,
+   "votantes": 1505,
+   "blancos": 10,
+   "nulos": 10,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 814,
+     "e": 7
+    },
+    {
+     "s": "UCIN",
+     "n": "UNIÓN DE CIUDADANOS INDEPENDIENTES",
+     "v": 251,
+     "e": 2
+    },
+    {
+     "s": "IPR",
+     "n": "INICIATIVA POLO RURAL (A LAMA)",
+     "v": 202,
+     "e": 1
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 152,
+     "e": 1
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 66
+    }
+   ],
+   "concejales": 11
+  },
+  "36026": {
+   "nombre_fuente": "MARÍN",
+   "censo": 19958,
+   "votantes": 11627,
+   "blancos": 161,
+   "nulos": 200,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 6317,
+     "e": 12
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 2538,
+     "e": 5
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 1989,
+     "e": 4
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 422
+    }
+   ],
+   "concejales": 21
+  },
+  "36029": {
+   "nombre_fuente": "MOAÑA",
+   "censo": 16221,
+   "votantes": 10201,
+   "blancos": 158,
+   "nulos": 181,
+   "partidos": [
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 5613,
+     "e": 10
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 3192,
+     "e": 6
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1057,
+     "e": 1
+    }
+   ],
+   "concejales": 17
+  },
+  "36032": {
+   "nombre_fuente": "MORAÑA",
+   "censo": 3499,
+   "votantes": 2754,
+   "blancos": 16,
+   "nulos": 44,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1275,
+     "e": 6
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 787,
+     "e": 3
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 632,
+     "e": 2
+    }
+   ],
+   "concejales": 11
+  },
+  "36041": {
+   "nombre_fuente": "POIO",
+   "censo": 14030,
+   "votantes": 9303,
+   "blancos": 100,
+   "nulos": 117,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 4903,
+     "e": 10
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 2131,
+     "e": 4
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 1640,
+     "e": 3
+    },
+    {
+     "s": "MXP",
+     "n": "MOVEMENTO X POIO",
+     "v": 412
+    }
+   ],
+   "concejales": 17
+  },
+  "36043": {
+   "nombre_fuente": "PONTE CALDELAS",
+   "censo": 4712,
+   "votantes": 3248,
+   "blancos": 24,
+   "nulos": 47,
+   "partidos": [
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1969,
+     "e": 8
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 755,
+     "e": 3
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 453,
+     "e": 2
+    }
+   ],
+   "concejales": 13
+  },
+  "36044": {
+   "nombre_fuente": "PONTECESURES",
+   "censo": 2612,
+   "votantes": 1717,
+   "blancos": 18,
+   "nulos": 34,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 683,
+     "e": 5
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 545,
+     "e": 4
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 378,
+     "e": 2
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 59
+    }
+   ],
+   "concejales": 11
+  },
+  "36038": {
+   "nombre_fuente": "PONTEVEDRA",
+   "censo": 66619,
+   "votantes": 41946,
+   "blancos": 536,
+   "nulos": 490,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 16117,
+     "e": 11
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 13004,
+     "e": 9
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 7354,
+     "e": 5
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 1451
+    },
+    {
+     "s": "POAL",
+     "n": "PONTEVEDRA ALTERNATIVA",
+     "v": 954
+    },
+    {
+     "s": "ESCO",
+     "n": "ESPAZO COMÚN",
+     "v": 585
+    },
+    {
+     "s": "PODEMOS-AV",
+     "n": "PODEMOS-ALIANZA VERDE",
+     "v": 581
+    },
+    {
+     "s": "PACMA",
+     "n": "PARTIDO ANIMALISTA CON EL MEDIO AMBIENTE",
+     "v": 479
+    },
+    {
+     "s": "CS",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANIA",
+     "v": 395
+    }
+   ],
+   "concejales": 25
+  },
+  "36040": {
+   "nombre_fuente": "PORTAS",
+   "censo": 2426,
+   "votantes": 1665,
+   "blancos": 13,
+   "nulos": 49,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 949,
+     "e": 7
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 327,
+     "e": 2
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 327,
+     "e": 2
+    }
+   ],
+   "concejales": 11
+  },
+  "36053": {
+   "nombre_fuente": "SOUTOMAIOR",
+   "censo": 6018,
+   "votantes": 4568,
+   "blancos": 34,
+   "nulos": 48,
+   "partidos": [
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 2148,
+     "e": 6
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1954,
+     "e": 6
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 384,
+     "e": 1
+    }
+   ],
+   "concejales": 13
+  },
+  "36056": {
+   "nombre_fuente": "VALGA",
+   "censo": 4877,
+   "votantes": 3651,
+   "blancos": 21,
+   "nulos": 46,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 2189,
+     "e": 9
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 662,
+     "e": 2
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 530,
+     "e": 2
+    },
+    {
+     "s": "VV",
+     "n": "VALGA VIVA-CANDIDATURAS VECIÑAIS",
+     "v": 203
+    }
+   ],
+   "concejales": 13
+  },
+  "36058": {
+   "nombre_fuente": "VILABOA",
+   "censo": 5029,
+   "votantes": 3314,
+   "blancos": 39,
+   "nulos": 50,
+   "partidos": [
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1600,
+     "e": 7
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1177,
+     "e": 5
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 448,
+     "e": 1
+    }
+   ],
+   "concejales": 13
+  },
+  "36023": {
+   "nombre_fuente": "GUARDA, A",
+   "censo": 8168,
+   "votantes": 5659,
+   "blancos": 70,
+   "nulos": 107,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 2365,
+     "e": 8
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 1474,
+     "e": 5
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1175,
+     "e": 3
+    },
+    {
+     "s": "ESCO",
+     "n": "ESPAZO COMÚN",
+     "v": 468,
+     "e": 1
+    }
+   ],
+   "concejales": 17
+  },
+  "36033": {
+   "nombre_fuente": "MOS",
+   "censo": 12383,
+   "votantes": 8881,
+   "blancos": 100,
+   "nulos": 143,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 4715,
+     "e": 10
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1990,
+     "e": 4
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 1807,
+     "e": 3
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 126
+    }
+   ],
+   "concejales": 17
+  },
+  "36036": {
+   "nombre_fuente": "OIA",
+   "censo": 2608,
+   "votantes": 1998,
+   "blancos": 17,
+   "nulos": 30,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 975,
+     "e": 6
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 678,
+     "e": 4
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 298,
+     "e": 1
+    }
+   ],
+   "concejales": 11
+  },
+  "36039": {
+   "nombre_fuente": "PORRIÑO, O",
+   "censo": 16187,
+   "votantes": 11084,
+   "blancos": 115,
+   "nulos": 158,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 7181,
+     "e": 16
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 1560,
+     "e": 3
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1229,
+     "e": 2
+    },
+    {
+     "s": "EU",
+     "n": "ESQUERDA UNIDA",
+     "v": 329
+    },
+    {
+     "s": "ALDP",
+     "n": "ALTERNATIVA LOCAL DO PORRIÑO",
+     "v": 285
+    },
+    {
+     "s": "SOMOSPORRIÑO",
+     "n": "SOMOS PORRIÑO",
+     "v": 151
+    },
+    {
+     "s": "XUNTOS+PORRIÑO",
+     "n": "MAIS PORRIÑO",
+     "v": 76
+    }
+   ],
+   "concejales": 21
+  },
+  "36048": {
+   "nombre_fuente": "ROSAL, O",
+   "censo": 5469,
+   "votantes": 3859,
+   "blancos": 31,
+   "nulos": 74,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 1670,
+     "e": 6
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 1629,
+     "e": 6
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 455,
+     "e": 1
+    }
+   ],
+   "concejales": 13
+  },
+  "36049": {
+   "nombre_fuente": "SALCEDA DE CASELAS",
+   "censo": 7277,
+   "votantes": 5373,
+   "blancos": 51,
+   "nulos": 98,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 2411,
+     "e": 6
+    },
+    {
+     "s": "MS",
+     "n": "MOVEMENTO SALCEDA",
+     "v": 1690,
+     "e": 4
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 773,
+     "e": 2
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 350,
+     "e": 1
+    }
+   ],
+   "concejales": 13
+  },
+  "36054": {
+   "nombre_fuente": "TOMIÑO",
+   "censo": 11475,
+   "votantes": 7732,
+   "blancos": 73,
+   "nulos": 122,
+   "partidos": [
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 3906,
+     "e": 9
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 2723,
+     "e": 6
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 802,
+     "e": 2
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 106
+    }
+   ],
+   "concejales": 17
+  },
+  "36055": {
+   "nombre_fuente": "TUI",
+   "censo": 13846,
+   "votantes": 9601,
+   "blancos": 96,
+   "nulos": 164,
+   "partidos": [
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 3371,
+     "e": 6
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 2976,
+     "e": 6
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 2055,
+     "e": 4
+    },
+    {
+     "s": "C 21",
+     "n": "CONVERXENCIA 21",
+     "v": 603,
+     "e": 1
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 336
+    }
+   ],
+   "concejales": 17
+  },
+  "36003": {
+   "nombre_fuente": "BAIONA",
+   "censo": 10347,
+   "votantes": 7201,
+   "blancos": 104,
+   "nulos": 112,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 3989,
+     "e": 11
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 1994,
+     "e": 5
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 606,
+     "e": 1
+    },
+    {
+     "s": "PODEMOS",
+     "n": "PODEMOS",
+     "v": 242
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 154
+    }
+   ],
+   "concejales": 17
+  },
+  "36021": {
+   "nombre_fuente": "GONDOMAR",
+   "censo": 12581,
+   "votantes": 8436,
+   "blancos": 155,
+   "nulos": 150,
+   "partidos": [
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 3539,
+     "e": 8
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 2704,
+     "e": 6
+    },
+    {
+     "s": "MM",
+     "n": "MANIFESTO MIÑOR",
+     "v": 1081,
+     "e": 2
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 807,
+     "e": 1
+    }
+   ],
+   "concejales": 17
+  },
+  "36035": {
+   "nombre_fuente": "NIGRÁN",
+   "censo": 15015,
+   "votantes": 9226,
+   "blancos": 153,
+   "nulos": 168,
+   "partidos": [
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 5064,
+     "e": 11
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 2603,
+     "e": 5
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 708,
+     "e": 1
+    },
+    {
+     "s": "PODEMOS - AV",
+     "n": "SOMOS NIGRÁN (PODEMOS - ALIANZA VERDE)",
+     "v": 268
+    },
+    {
+     "s": "EU",
+     "n": "ESQUERDA UNIDA",
+     "v": 262
+    }
+   ],
+   "concejales": 17
+  },
+  "36037": {
+   "nombre_fuente": "PAZOS DE BORBÉN",
+   "censo": 2564,
+   "votantes": 1996,
+   "blancos": 11,
+   "nulos": 14,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 844,
+     "e": 5
+    },
+    {
+     "s": "AGRUPACIÓN DE ELECTORES ALTERNATIVA VECIÑAL",
+     "n": "AGRUPACIÓN DE ELECTORES ALTERNATIVA VECIÑAL",
+     "v": 608,
+     "e": 4
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 296,
+     "e": 1
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 223,
+     "e": 1
+    }
+   ],
+   "concejales": 11
+  },
+  "36045": {
+   "nombre_fuente": "REDONDELA",
+   "censo": 24431,
+   "votantes": 15789,
+   "blancos": 176,
+   "nulos": 269,
+   "partidos": [
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 6920,
+     "e": 10
+    },
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 5018,
+     "e": 7
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 2503,
+     "e": 3
+    },
+    {
+     "s": "AER",
+     "n": "AGRUPACIÓN DE ELECTORES DE REDONDELA",
+     "v": 858,
+     "e": 1
+    },
+    {
+     "s": "UDEC",
+     "n": "UNIDAD DE CENTRO",
+     "v": 45
+    }
+   ],
+   "concejales": 21
+  },
+  "36057": {
+   "nombre_fuente": "VIGO",
+   "censo": 237245,
+   "votantes": 136479,
+   "blancos": 1512,
+   "nulos": 1240,
+   "partidos": [
+    {
+     "s": "PSdeG-PSOE",
+     "n": "PARTIDO DOS SOCIALISTAS DE GALICIA-PSOE",
+     "v": 82313,
+     "e": 19
+    },
+    {
+     "s": "PP",
+     "n": "PARTIDO POPULAR",
+     "v": 25142,
+     "e": 5
+    },
+    {
+     "s": "BNG",
+     "n": "BLOQUE NACIONALISTA GALEGO",
+     "v": 15008,
+     "e": 3
+    },
+    {
+     "s": "PODEMOS-MAREA DE VIGO",
+     "n": "PODEMOS-MAREA DE VIGO-ESQUERDA UNIDA-VERDES EQUO-ALIANZA VERDE",
+     "v": 6523
+    },
+    {
+     "s": "VOX",
+     "n": "VOX",
+     "v": 3573
+    },
+    {
+     "s": "CS",
+     "n": "CIUDADANOS-PARTIDO DE LA CIUDADANIA",
+     "v": 687
+    },
+    {
+     "s": "PCTG",
+     "n": "PARTIDO COMUNISTA DE LOS TRABAJADORES DE ESPAÑA/PARTIDO COMUNISTA DOS TRABALLADORES DA GALIZA",
+     "v": 481
+    }
+   ],
+   "concejales": 27
+  }
+ }
+}
