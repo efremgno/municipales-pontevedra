@@ -9,7 +9,7 @@
   // Antes de pintar nada, para que no parpadee: el tema elegido la última vez
   try { const t = localStorage.getItem("tema"); if (t === "claro" || t === "oscuro") document.documentElement.dataset.tema = t; } catch (e) {}
 </script>
-<link rel="stylesheet" href="style.css?v=8">
+<link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
 <header class="cabecera">
@@ -42,10 +42,12 @@
     <input type="range" id="ret" min="10" max="150" step="5" value="100">
   </label>
   <label class="chk"><input type="checkbox" id="partic" checked>
-    Ajustar a la participación de las municipales
+    <span>Ajustar a la participación de las municipales
+      <small class="ayuda">En las municipales vota menos gente que en las generales: el voto de Vox se reduce en la misma proporción.</small></span>
   </label>
   <label class="chk"><input type="checkbox" id="ajuste">
-    Mover también a los demás partidos según el cambio entre generales
+    <span>Mover también a los demás partidos según el cambio entre generales
+      <small class="ayuda" id="ayudaAjuste"></small></span>
   </label>
 </section>
 
@@ -92,6 +94,6 @@
   mapa, límites municipales del IGN.</p>
 </footer>
 
-<script src="app.js?v=8"></script>
+<script src="app.js?v=9"></script>
 </body>
 </html>

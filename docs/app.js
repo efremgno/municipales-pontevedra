@@ -392,7 +392,17 @@ function seleccionar(ine) {
   document.querySelectorAll("#tabla tbody tr").forEach(tr => tr.classList.toggle("sel", tr.dataset.ine === ine));
 }
 
+function pintarAyuda() {
+  const nombre = id => (S.datos.elecciones.find(e => e.id === id) || {}).corto || "";
+  const comp = GENERAL_DE_BASE[S.base];
+  $("#ayudaAjuste").textContent = comp === S.ref
+    ? `Ahora no cambia nada: la referencia (${nombre(S.ref)}) es la misma generales con la que se compara la base.`
+    : `PP, PSOE, BNG, Sumar y Cs suben o bajan en cada concello lo mismo que entre ${nombre(comp)} y ${nombre(S.ref)}. ` +
+      "Las listas locales no cambian. Es un escenario más exigente si los demás crecieron.";
+}
+
 function todo() {
+  pintarAyuda();
   recalcular();
   pintarResumen(); pintarMapa(); pintarTabla(); pintarFicha();
 }
@@ -417,7 +427,7 @@ function montarTema() {
 montarTema();
 
 // ---------- Inicio ----------
-Promise.all([fetch("data/datos.json?v=8").then(r => r.json()), fetch("data/mapa.json?v=8").then(r => r.json())])
+Promise.all([fetch("data/datos.json?v=9").then(r => r.json()), fetch("data/mapa.json?v=9").then(r => r.json())])
   .then(([datos, mapa]) => {
     S.datos = datos; S.mapa = mapa;
     montarControles(); montarMapa();
