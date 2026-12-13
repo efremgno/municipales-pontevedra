@@ -397,8 +397,27 @@ function todo() {
   pintarResumen(); pintarMapa(); pintarTabla(); pintarFicha();
 }
 
+// ---------- Tema ----------
+function montarTema() {
+  const caja = $("#tema");
+  const marcar = t => {
+    caja.dataset.sel = t;
+    caja.querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.tema === t));
+  };
+  marcar(document.documentElement.dataset.tema || "auto");
+  caja.querySelectorAll("button").forEach(b => b.onclick = () => {
+    const t = b.dataset.tema, raiz = document.documentElement;
+    raiz.classList.add("cambiando-tema");
+    if (t === "auto") delete raiz.dataset.tema; else raiz.dataset.tema = t;
+    try { t === "auto" ? localStorage.removeItem("tema") : localStorage.setItem("tema", t); } catch (e) {}
+    marcar(t);
+    setTimeout(() => raiz.classList.remove("cambiando-tema"), 350);
+  });
+}
+montarTema();
+
 // ---------- Inicio ----------
-Promise.all([fetch("data/datos.json?v=7").then(r => r.json()), fetch("data/mapa.json?v=7").then(r => r.json())])
+Promise.all([fetch("data/datos.json?v=8").then(r => r.json()), fetch("data/mapa.json?v=8").then(r => r.json())])
   .then(([datos, mapa]) => {
     S.datos = datos; S.mapa = mapa;
     montarControles(); montarMapa();

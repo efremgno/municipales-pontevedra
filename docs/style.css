@@ -17,8 +17,9 @@
   --t-g3: #fff; --t-g2: #102b08; --t-g1: #14380a; --t-o1: #4a2a0c; --t-o2: #fff;
   --mapa-trazo: #ffffff;
 }
+/* Tema oscuro: si lo pide el sistema (salvo que se haya elegido «claro») o si se elige a mano */
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-tema="claro"]) {
     color-scheme: dark;
     --fondo: #121212;
     --superficie: #1c1c1c;
@@ -35,6 +36,22 @@
     --mapa-trazo: #1c1c1c;
   }
 }
+:root[data-tema="oscuro"] {
+  color-scheme: dark;
+  --fondo: #121212;
+  --superficie: #1c1c1c;
+  --borde: #333;
+  --texto: #ededed;
+  --texto-2: #a3a3a3;
+  --acento: #7ccf55;
+  --acento-suave: #1f2c19;
+  --malo: #f07167;
+  --e3: #a6e57f; --e2: #5fae38; --e1: #2f6a1d; --ec: #8a6a1f; --e0: #333333; --sd: #262626;
+  --t-e3: #10260a; --t-e2: #0c1f06; --t-e1: #fff; --t-ec: #fff;
+  --g3: #a6e57f; --g2: #5fae38; --g1: #2c5320; --o1: #6b4022; --o2: #f08a4b;
+  --t-g3: #10260a; --t-g2: #0c1f06; --t-g1: #fff; --t-o1: #fff; --t-o2: #2a1203;
+  --mapa-trazo: #1c1c1c;
+}
 
 * { box-sizing: border-box; }
 body {
@@ -47,7 +64,30 @@ h3 { font-size: .92rem; margin: 1.1rem 0 .4rem; color: var(--texto-2); text-tran
 .sub, .nota { color: var(--texto-2); margin: .2rem 0 0; font-size: .88rem; }
 .num { font-variant-numeric: tabular-nums; text-align: right; }
 
-.cabecera { padding: 1.1rem 1.4rem .6rem; }
+.cabecera { padding: 1.1rem 1.4rem .6rem; display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; }
+
+/* Selector de tema: tres botones con una píldora que se desliza */
+.tema {
+  position: relative; display: inline-grid; grid-template-columns: repeat(3, 2.1rem); flex: none;
+  padding: 3px; border: 1px solid var(--borde); border-radius: 999px; background: var(--superficie); box-shadow: var(--sombra);
+}
+.tema button {
+  position: relative; z-index: 1; height: 1.8rem; border: 0; background: none; color: var(--texto-2);
+  cursor: pointer; border-radius: 999px; display: grid; place-items: center; transition: color .2s;
+}
+.tema button:hover { color: var(--texto); }
+.tema button[aria-pressed="true"] { color: var(--superficie); }
+.tema button:focus-visible { outline: 2px solid var(--acento); outline-offset: 1px; }
+.tema svg { width: 1rem; height: 1rem; }
+.tema .pildora {
+  position: absolute; top: 3px; left: 3px; width: 2.1rem; height: 1.8rem; border-radius: 999px;
+  background: var(--texto); transition: transform .25s cubic-bezier(.3,.7,.4,1);
+}
+.tema[data-sel="claro"] .pildora { transform: translateX(2.1rem); }
+.tema[data-sel="oscuro"] .pildora { transform: translateX(4.2rem); }
+/* Al cambiar de tema, los colores se funden en vez de saltar */
+.cambiando-tema, .cambiando-tema * { transition: background-color .3s, color .3s, border-color .3s, fill .3s !important; }
+@media (prefers-reduced-motion: reduce) { .tema .pildora, .cambiando-tema, .cambiando-tema * { transition: none !important; } }
 .controles {
   display: flex; flex-wrap: wrap; gap: .8rem 1.4rem; align-items: end;
   margin: 0 1.4rem; padding: .8rem 1rem; background: var(--superficie);
